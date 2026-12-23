@@ -1,0 +1,72 @@
+# Dự án Foundry của sách "Uniswap chuyên sâu".
+# Mã Uniswap nằm ngoài dự án, ở ../code-uniswap (phiên bản theo VERSIONS.md).
+[profile.default]
+src = "thuvien"
+test = "."
+script = "script"
+out = "out"
+cache_path = "cache"
+libs = ["../code-uniswap"]
+allow_paths = ["../code-uniswap"]
+auto_detect_solc = true
+ffi = false
+# Dự án riêng của chương 12 (mã trước khi sửa) có foundry.toml và remapping của riêng mình
+skip = ["ch12/cu/**"]
+optimizer = true
+optimizer_runs = 200
+# Không gắn mã băm metadata vào mã chạy của hợp đồng do sách viết (chỉ còn phần ghi phiên bản solc): địa chỉ CREATE2, salt và gas của các ví dụ
+# không còn phụ thuộc vào đường dẫn hay danh sách remapping của máy biên dịch. Các cấu hình riêng ở
+# additional_compiler_profiles đặt lại metadata đúng như kho Uniswap tương ứng, để mã chạy của hợp đồng
+# Uniswap giống bản mà kho gốc sinh ra.
+bytecode_hash = "none"
+fs_permissions = [{ access = "read", path = "./" }, { access = "read-write", path = "./ch02/ket-qua" }]
+remappings = [
+  "forge-std/=../code-uniswap/v4-core/lib/forge-std/src/",
+  "@uniswap/v2-core/=../code-uniswap/v2-core/",
+  "@uniswap/lib/=../code-uniswap/solidity-lib/",
+  "v2-core/=../code-uniswap/v2-core/contracts/",
+  "v2-periphery/=../code-uniswap/v2-periphery/contracts/",
+  "v3-core/=../code-uniswap/v3-core/contracts/",
+  "v3-periphery/=../code-uniswap/v3-periphery/contracts/",
+  "@uniswap/v3-core/=../code-uniswap/v3-core/",
+  "@openzeppelin/contracts/=../code-uniswap/openzeppelin-contracts-0.7/contracts/",
+  # Các tiền tố của v4 (v4-core/, v4-periphery/, solmate/, openzeppelin-contracts/) do Foundry tự dò với
+  # đường dẫn tuyệt đối. Hai tiền tố @uniswap/v4-core/ và permit2/ cùng hai remapping theo ngữ cảnh nằm
+  # trong remappings.txt, do ./tao-remapping.sh sinh (xem chú thích trong tệp đó).
+]
+# Thiết lập biên dịch của kho v2 (.waffle.json): tối ưu 999999 lượt, EVM istanbul.
+# Thiết lập của kho v3-core (hardhat.config.ts): tối ưu 800 lượt. Kho gốc còn tắt mã băm metadata; ở đây không cần.
+additional_compiler_profiles = [
+  { name = "v2", evm_version = "istanbul", optimizer_runs = 999999, bytecode_hash = "Ipfs" },
+  { name = "v3", evm_version = "istanbul", optimizer_runs = 800, bytecode_hash = "None" },
+  { name = "v3p", evm_version = "istanbul", optimizer_runs = 1000000, bytecode_hash = "None" },
+  { name = "v3npm", evm_version = "istanbul", optimizer_runs = 2000, bytecode_hash = "None" },
+  { name = "v4", evm_version = "cancun", optimizer_runs = 44444444, via_ir = true, bytecode_hash = "None" },
+  { name = "v4posm", evm_version = "cancun", optimizer_runs = 30000, via_ir = true, bytecode_hash = "None" },
+  { name = "permit2", evm_version = "london", optimizer_runs = 1000000, via_ir = true, bytecode_hash = "None" },
+  { name = "uniswapx", evm_version = "cancun", optimizer_runs = 1000000, via_ir = false, bytecode_hash = "Ipfs" },
+]
+compilation_restrictions = [
+  { paths = "thuvien/v2/**", evm_version = "istanbul", optimizer_runs = 999999 },
+  { paths = "pld/v2-sua/**", evm_version = "istanbul", optimizer_runs = 999999 },
+  { paths = "../code-uniswap/v2-core/**", evm_version = "istanbul", optimizer_runs = 999999 },
+  { paths = "../code-uniswap/v2-periphery/**", evm_version = "istanbul", optimizer_runs = 999999 },
+  { paths = "../code-uniswap/solidity-lib/**", evm_version = "istanbul", optimizer_runs = 999999 },
+  { paths = "thuvien/v3/**", evm_version = "istanbul", optimizer_runs = 800 },
+  { paths = "thuvien/v3p/**", evm_version = "istanbul", optimizer_runs = 1000000 },
+  { paths = "thuvien/v3npm/**", evm_version = "istanbul", optimizer_runs = 2000 },
+  { paths = "thuvien/v4/**", evm_version = "cancun", optimizer_runs = 44444444, via_ir = true },
+  { paths = "thuvien/v4posm/**", evm_version = "cancun", optimizer_runs = 30000, via_ir = true },
+  { paths = "thuvien/permit2/**", evm_version = "london", optimizer_runs = 1000000, via_ir = true },
+  { paths = "thuvien/ur/**", evm_version = "cancun", optimizer_runs = 44444444, via_ir = true },
+  { paths = "thuvien/x/**", evm_version = "cancun", optimizer_runs = 1000000, via_ir = false },
+]
+
+[fuzz]
+runs = 2000
+seed = "0x2026"
+
+[invariant]
+runs = 200
+depth = 50
+fail_on_revert = false

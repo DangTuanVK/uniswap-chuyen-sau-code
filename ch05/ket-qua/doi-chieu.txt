@@ -1,0 +1,105 @@
+PHI_SAU_MOT_LENH  (lenh doi 100 token0 cua chuong 4)
+buoc  tick_ke      L   phi                   phi/L*1e18
+   1    13800  12000      57534015118458056  4794501259871.504883
+   2    13200   5000     229814701275480924  45962940255096.187500
+   3        0   2000      12651283606061021  6325641803030.510742
+fg0 19424366702593564909027508304207649  khop_pool: True
+fo0(13200) = 17271862337564309983397056434999043  khop_pool: True
+fo0(13800) = 1631484236914497087292651891008070  khop_pool: True
+fo0(13800)/2^128*1e18 = 4794501259871.504883   fo0(13200)/2^128*1e18 = 50757441514967.687500   fg0/2^128*1e18 = 57083083317998.203125
+phi_trong0  alice [0, 27720] = 19424366702593564909027508304207649  (x1e18/2^128 = 57083083317998.203125)
+phi_trong0    bob [13800, 13920] = 1631484236914497087292651891008070  (x1e18/2^128 = 4794501259871.504883)
+phi_trong0  carol [13200, 13800] = 15640378100649812896104404543990973  (x1e18/2^128 = 45962940255096.187500)
+ly_thuyet  alice = 0.114166167
+ly_thuyet    bob = 0.047945013
+ly_thuyet  carol = 0.137888821
+ alice: phi0 =   114166166635996399 (0.114166)  phi1 =                    0 (0.000000)
+   bob: phi0 =    47945012598715046 (0.047945)  phi1 =                    0 (0.000000)
+ carol: phi0 =   137888820765288554 (0.137889)  phi1 =                    0 (0.000000)
+khop_pool_tokensOwed: True
+tong_phi 300000000000000001  tong_ghi_cho_vi_the 299999999999999999  con_du_trong_pool 2
+
+HAI_LENH  (doi nguoc 400 token1)
+buoc  tick_ke      L   phi                   phi/L*1e18
+   1    13200   2000      47164132827395867  23582066413697.933594
+   2    13800   5000     886433263753703811  177286652750740.750000
+   3    13920  12000     266402603418900323  22200216951575.027344
+amount0 -102772309799682940318 amount1 400000000000000000000  khop_pool: True
+tick 13873 L 12000  khop_pool: True
+gia_cuoi 4.004100
+fg1 75906425568092763293558392463148044  khop_pool: True
+fo(13200) x1e18/2^128 = (6325641803030.510742, 23582066413697.933594)  khop_pool: True
+fo(13800) x1e18/2^128 = (52288582058126.695312, 200868719164438.687500)  khop_pool: True
+ alice: phi0 =   114166166635996399 (0.114166)  phi1 =   446137872232027445 (0.446138)
+   bob: phi0 =    47945012598715046 (0.047945)  phi1 =   222002169515750269 (0.222002)
+ carol: phi0 =   137888820765288554 (0.137889)  phi1 =   531859958252222286 (0.531860)
+khop_pool_tokensOwed: True
+
+VI_THE_MO_SAU  (Erin mo [13500, 13800] L = 1000 khi tick = 13873)
+phi_trong0_luc_mo 115792089237316195423570985008687907853269983034156327124960496715261238631866
+  = 2^256 - 1631484236914497087292651891008070  khop_pool: True
+  phan_bu x1e18/2^128 = 4794501259871.504883   (= fo0(13500) - fo0(13800))
+phi_trong1_luc_mo = 2^256 - 7554342370440291273654085699321459  khop_pool: True
+buoc  tick_ke      L   phi                   phi/L*1e18
+   1    13800  12000      66778678507674527  5564889875639.543945
+   2    13500   6000      83221321492325474  13870220248720.912109
+amount1 -197460597970093568279 tick 13617 L 6000  khop_pool: True
+phi_trong0_sau_lenh 3088307139034982758928218025286222  (khong con tran)
+erin_phi0 13870220248720912 (0.013870)  khop_pool: True
+ly_thuyet_erin = phi_buoc_2 / 6 = 0.013870220
+ alice: phi0 =   153036386884717312 (0.153036)  phi1 =   446137872232027445 (0.446138)
+   bob: phi0 =   103593911355110485 (0.103594)  phi1 =   222002169515750269 (0.222002)
+ carol: phi0 =   179499481511451291 (0.179499)  phi1 =   531859958252222286 (0.531860)
+khop_pool_tokensOwed: True
+neu_tinh_phi_sau_tung_lenh: alice 114166166635996399 + phan cua lenh 3 -> 153036386884717311  (it hon 1 don vi nho nhat)
+
+RUT_VA_THU  (Bob rut toan bo sau lenh doi 100 token0)
+bob_nap 14.070274 A + 63.532442 B
+bob_rut 30004000172152638249 (30.004000 A) + 0 B  khop_pool: True
+bob_phi0 47945012598715046  tong_thu 30051945184751353295  khop_pool: True
+gia_tri_theo_gia_ban_dau_4 (4.0000): neu_giu_token = 119.8135 B   sau_khi_rut = 120.2078 B   chenh = +0.3942 B
+gia_tri_theo_gia_sau_lenh (3.7129): neu_giu_token = 115.7741 B   sau_khi_rut = 111.5802 B   chenh = -4.1939 B
+gia_trung_binh_Bob_mua_A = 3.987294  (B cho moi A, chua ke phi)
+tick_con_lai [0, 13200, 13800, 27720]  bitmap_tu_0 0x0000004010000000000000000000000000000000000000000000000000000001  khop_pool: True
+
+PHI_GIAO_THUC  (mau so 6 cho ca hai token)
+slot0.feeProtocol = 6 + 6 * 16 = 102
+phi_tung_buoc_sau_khi_tru_phan_giao_thuc [47945012598715047, 191512251062900770, 10542736338384185]
+phi_giao_thuc 49999999999999999 (0.050000000)  khop_pool: True
+fg0 16186972252161304242092864440590136  khop_pool: True
+ alice: phi0 =    95138472196663667 (0.095138)  phi1 =                    0 (0.000000)
+   bob: phi0 =    39954177165595872 (0.039954)  phi1 =                    0 (0.000000)
+ carol: phi0 =   114907350637740461 (0.114907)  phi1 =                    0 (0.000000)
+khop_pool_tokensOwed: True
+ti_le_giao_thuc_tren_tong_phi = 0.166667
+
+ORACLE
+tickCumulative_tai_0_600_1200_1800 [0, 8317800, 16188600, 24512400]
+observe {0: 24512400, 300: 20350500, 900: 12253200, 1800: 0}  khop_tinh_tay: True
+tick_trung_binh_30_phut 13618  gia_trung_binh_nhan = 3.902947
+gia_tung_doan ['3.999745', '3.712607', '4.003747']  trung_binh_cong = 3.905367  trung_binh_nhan_chinh_xac = 3.902947
+tick_trung_binh_10_phut_cuoi 13873  15_phut_cuoi 13621
+secondsPerLiquidity_tai_1800 136112946768375385385  khop_pool: True
+thanh_khoan_trung_binh_dieu_hoa_30_phut = 4500.00  (trung binh cong:  8666.67)
+
+THAO_TUNG_GIA
+a: tick 13863 -> 9604 -> 13861  gia_giao_ngay_khi_bi_day = 2.6126 (-34.68%)
+a: tick_tb_30_phut = 13863  (khong doi)
+a: A_mat = 1.655757  =  0.552% luong da dung
+b: tick 13861 -> 9591  giu 12 giay; tick_tb_30_phut = 13832  tinh_tay = 13832
+b: lech_tb_30_phut = -29 tick = -0.290%   lech_tb_5_phut = -171 tick = -1.695%   tinh_tay_5_phut = 13690
+b: A_mat = 1.655160
+
+FLASH  (vay 100 token0)
+phi 300000000000000000  fg0_tang 8507059173023461586584365185794205  khop_pool: True
+alice 49999999999999999 bob 249999999999999999 carol 0  khop_pool: True
+
+NFT  (khoang [13800, 13920], gia can 2)
+erin: muon 10 A + 100 B   L_theo_A = 7107.1820  L_theo_B = 15739.9900  ->  L = 7107.1820
+   dung 10.000000 A + 45.153662 B   khop_pool: True
+frank: muon 30 A + 100 B   L_theo_A = 21321.5459  L_theo_B = 15739.9900  ->  L = 15739.9900
+   dung 22.146598 A + 100.000000 B   khop_pool: True
+thanh_khoan_pool 34847172017123476291813  khop_pool: True
+erin_phi0 6118587158318740  khop_pool: True
+vi_the_chung_cua_NPM_duoc_ghi 19669176028886924  con_lai_sau_khi_erin_thu 13550588870568184  khop_pool: True
+phan_cua_frank_chua_ghi_trong_NPM 13550588870568184

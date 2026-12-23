@@ -1,0 +1,64 @@
+
+[PASS] test_DoiBangETH()
+Logs:
+  DOI_BANG_ETH
+  nap_A 4000000000000000000000
+  nap_ETH 1000000000000000000000
+  co_phan 1999999999999999999000
+  WETH_trong_pool 1000000000000000000000
+  ETH_cua_router 0
+  bob_gui_ETH 100000000000000000000
+  bob_nhan_A 362644357552059652632
+
+[PASS] test_LuongRaChoTruoc()
+Logs:
+  LUONG_RA_CHO_TRUOC
+  bob_nhan_B 362000000000000000000
+  bob_tra_A 99804636559486044721
+  cong_thuc_lam_tron_xuong 99804636559486044720
+
+[PASS] test_RutBangChuKy()
+Logs:
+  RUT_BANG_CHU_KY
+  co_phan_cua_alice 1999999999999999999000
+  han_muc_truoc 0
+  nonce_truoc 0
+  alice_nhan_A 999999999999999999500
+  alice_nhan_B 3999999999999999998000
+  han_muc_sau 0
+  nonce_sau 1
+  co_phan_con_lai_trong_pool 1000
+  dung_lai_chu_ky UniswapV2: INVALID_SIGNATURE
+
+[PASS] test_ThuVienOracle()
+Logs:
+  THU_VIEN_ORACLE
+  price0CumulativeLast_trong_pool_truoc 0
+  price0CumulativeLast_trong_pool_sau_600_giay 0
+  thu_vien_price0 12461512460483586308473191190128230400
+  thu_vien_price1 778844528780224144279574449383014400
+  thoi_diem 1800000600
+  sau_sync_price0 12461512460483586308473191190128230400
+  gia_trung_binh_x1e6 4000000
+  token0_la_A true
+
+[PASS] test_ThuVienThanhKhoan()
+Logs:
+  THU_VIEN_THANH_KHOAN
+  ban_A_vao_pool true
+  luong_vao_toi_uu 109772510096210050132
+  du_tru_A_sau 1109772510096210050132
+  du_tru_B_sau 3605412180454950251494
+  gia_pool_sau_x1e6 3248784
+  co_phan_cua_alice 1999999999999999999000
+  gia_tri_A 999999999999999999500
+  gia_tri_B 3999999999999999998000
+
+[PASS] test_TokenThuPhi()
+Logs:
+  TOKEN_THU_PHI
+  swapExactTokensForTokens UniswapV2: K
+  ban_SupportingFeeOnTransferTokens_bob_nhan_B 359343698888598647678
+  pool_nhan_token_phi 99000000000000000000
+
+

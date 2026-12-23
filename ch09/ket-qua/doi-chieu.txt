@@ -1,0 +1,48 @@
+MA_HOA  (MINT_POSITION = 0x02, SETTLE_PAIR = 0x0d)
+PoolKey trong du lieu: currency0 0x1d1499e622d69689cdf9004d05ec547d650ff211  currency1 0xa4ad4f68d0b91cfd19687c881e50f3a00242828c  fee 3000  tickSpacing 60  hooks 0x0
+do_dai: tu ma hoa 768  that 768  = 24 tu 32 byte: True
+khop_tung_byte: True
+tu 0 (do lech cua actions) = 64   tu 1 (do lech cua params) = 128
+tu 2 (do dai actions) = 2   tu 3 = 0x020d0000...
+do_dai params[0] = 416 byte (13 tu)  params[1] = 64 byte
+
+POSITION_INFO  (200 bit poolId | 24 bit tickUpper | 24 bit tickLower | 8 bit hasSubscriber)
+hasSubscriber 0  tickLower 13800  tickUpper 13920
+poolId_25_byte_cao 0xc5dd4e6603a4e20494bcbabf296e2510f1ecc3fe1abe62b2ed  khop_25_byte_cao_cua_PoolId: True
+
+MINT  (vi the cua Bob, L = 10000 tren [13800, 13920), can gia 2)
+bob_tra 14070274318513004417 63532441712745888880 (14.070274 A, 63.532442 B)  khop: True
+
+DOI  (Dave doi 100 A qua router toi thieu; sau do doi nguoc 400 B)
+nhan_B 386504464852413859554  khop: True  tick 13118
+doi_nguoc_nhan_A 102772309799682940318  khop: True
+
+VONG_DOI  (sau lenh doi 100 A)
+alice_thu_phi 114166166635996399  khop: True
+carol_tang_300: goc can nap 4582505143433089625 (4.582505 A)  phi dang cho 137888820765288554 (0.137889 A)  phai tra 4444616322667801071  khop: True
+bob_huy: goc 30004000172152638249  phi 47945012598715046  tong 30051945184751353295  khop: True
+
+QUOTER
+bao_gia_100_A 386504464852413859554  khop: True
+bao_gia_nhan_50_B_can_A 12563787395589691832  khop: True
+
+TRICH_PHAN  (TAKE_PORTION 25 phan van cua luong ra)
+erin_nhan 966261162131034648  dave_nhan 385538203690282824906  khop: True
+
+DO_DAI  (tinh bang bo ma hoa o dau tep)
+SWAP_EXACT_IN_SINGLE + SETTLE_ALL + TAKE_ALL: 832 byte = 26 tu;  khop do dai that: True
+BURN_POSITION + TAKE_PAIR: 544 byte = 17 tu
+
+POSITION_INFO_AM  (tick am: tickLower = -120, tickUpper = 60, cung pool)
+info 0xc5dd4e6603a4e20494bcbabf296e2510f1ecc3fe1abe62b2ed00003cffff8800  8 byte thap 0xed00003cffff8800  giai ma: -120 60
+
+GAS  (so cua chuoi thu)
+mint_qua_PositionManager 377493   doi_qua_router_toi_thieu 131026   quoter_uoc_luong 94027
+
+KICH_CO  (ma chay cua cac hop dong, byte; gioi han EIP-170 la 24576)
+PositionManager 23877
+V4Quoter 5820
+StateView 3531
+RouterToiThieu 6765
+Permit2 9152
+PoolManager 24009

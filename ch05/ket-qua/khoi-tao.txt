@@ -1,0 +1,14 @@
+
+[PASS] test_KhoiTaoNeuCan()
+Logs:
+  KHOI_TAO_NEU_CAN
+  lan_1_pool_khop_nha_may true
+  lan_1_gia_la_2_nhan_Q96 true
+  lan_2_cung_dia_chi true
+  lan_2_gia_giu_nguyen true
+  pool_chua_co_gia true
+  lan_3_cung_dia_chi true
+  lan_3_gia_la_3_nhan_Q96 true
+  token_sai_thu_tu bi_huy
+
+

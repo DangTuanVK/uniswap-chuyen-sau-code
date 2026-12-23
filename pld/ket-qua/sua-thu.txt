@@ -1,0 +1,15 @@
+
+[PASS] test_BanGoc_BaoGiaCu()
+Logs:
+  BAN_GOC bao gia phi 3 phan nghin: luong ra 90661089388014913158
+
+[PASS] test_BanSua_BaoGiaCu()
+Logs:
+  BAN_SUA bao gia phi 3 phan nghin: bi huy voi UniswapV2: K, luong ra da yeu cau 90661089388014913158
+
+[PASS] test_BanSua_BaoGiaMoi()
+Logs:
+  BAN_SUA bao gia phi 5 phan nghin: luong ra 90495679854479308776
+  BAN_SUA yeu cau them 1 don vi: bi huy voi UniswapV2: K
+
+

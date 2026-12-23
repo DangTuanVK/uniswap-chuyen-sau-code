@@ -1,0 +1,33 @@
+1. CAC DANG Q DUNG TRONG UNISWAP
+UQ112x112: 112 bit nguyen, 112 bit thap phan, kieu uint224; buoc 2^-112 = 1.926e-34; gia tri lon nhat ~ 2^112 = 5.192e+33; v2: price0CumulativeLast
+Q64.96: 64 bit nguyen, 96 bit thap phan, kieu uint160; buoc 2^-96 = 1.262e-29; gia tri lon nhat ~ 2^64 = 1.845e+19; v3, v4: sqrtPriceX96
+Q128.128: 128 bit nguyen, 128 bit thap phan, kieu uint256; buoc 2^-128 = 2.939e-39; gia tri lon nhat ~ 2^128 = 3.403e+38; v3, v4: feeGrowthGlobal0X128
+
+2. VI DU MA HOA
+v2  reserve0 = 1000e18, reserve1 = 2000e18
+    UQ112x112.encode(reserve1).uqdiv(reserve0) = 10384593717069655257060992658440192 = 2 * 2^112: True
+v2  reserve0 = 3e18, reserve1 = 1e18
+    ma hoa = 1730765619511609209510165443073365
+    gia tri thuc cua ma = 0.3333333333333333148296162562473909929395
+    sai so so voi 1/3  = 6.420e-35 (nho hon 2^-112 = 1.926e-34)
+v3  gia P = 1      -> sqrtPriceX96 = 79228162514264337593543950336
+v3  gia P = 2000e6/1e18 (USDC tho tren WETH tho) -> sqrtPriceX96 = 3543191142285914205922034
+    doc nguoc: (s/2^96)^2 * 1e12 = 2000.000000 USDC cho 1 WETH
+v3  phi 0,003e18 tren thanh khoan L = 1000e18 -> feeGrowthGlobalX128 tang 1020847100762815390390123822295304
+    vi the co L = 10e18 nhan lai floor(fg * L / 2^128) = 29999999999999 (dung ra la 3e13 = 30000000000000 )
+
+3. LAM TRON
+7*10/3: lam tron xuong = 23, lam tron len = 24; chenh nhau dung 1 don vi khi phep chia co du
+quy tac: luong pool TRA cho nguoi dung lam tron xuong, luong pool THU lam tron len
+
+4. MULDIV VOI TU 8 BIT
+a = 200, b = 150, d = 236, tu 8 bit; tich that = 30000 = 117*256 + 48
+prod0 = a*b mod 2^8 = 48;  mm = a*b mod (2^8-1) = 165;  prod1 = mm - prod0 - muon = 117
+du = a*b mod d = 28;  sau khi tru du: prod1 = 117, prod0 = 20  (tich moi = 29972, chia het cho d)
+twos = 4;  d le = 59;  prod0 sau khi don bit cua prod1 xuong = 69
+nghich dao khoi dau (3d xor 2) mod 2^8 = 179;  d*inv mod 16 = 1
+buoc Newton: inv = 243;  d*inv mod 2^8 = 1
+ket qua = prod0 * inv mod 2^8 = 127
+doi chieu: floor(a*b/d) = 127 khop: True
+kiem vet can 8 bit: 297750 bo (a, b, d) co ket qua vua mot tu, tat ca khop
+kiem ngau nhien 256 bit: 20000 bo, tat ca khop (hat giong 2026)

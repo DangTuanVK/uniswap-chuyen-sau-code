@@ -1,0 +1,22 @@
+
+[PASS] test_Checked()
+Logs:
+  CHECKED_0_8
+  khai_thac_bi_huy_do_tran_so true
+  kho_van_con 5000000000000000000
+
+[PASS] test_DaSua()
+Logs:
+  DA_SUA
+  khai_thac_bi_chan true
+  kho_van_con 5000000000000000000
+
+[PASS] test_Unchecked()
+Logs:
+  UNCHECKED
+  kho_truoc 5000000000000000000
+  so_lan_rut_lai 5
+  kho_sau 0
+  eve_co 6000000000000000000
+
+

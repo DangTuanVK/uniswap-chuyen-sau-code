@@ -1,0 +1,204 @@
+No files changed, compilation skipped
+
+Ran 13 tests for ch07/PoolV4.t.sol:PoolV4Test
+[PASS] test_BaKieuLenh()
+Logs:
+  BA_KIEU_LENH
+  v4_ra_co_dinh_delta0 -12563787395589691832
+  v4_ra_co_dinh_delta1 50000000000000000000
+  v3_ra_co_dinh_amount0 12563787395589691832
+  v3_ra_co_dinh_amount1 -50000000000000000000
+  sqrt_gia_tick_13800 157952969166834129406882462476
+  v4_gioi_han_delta0 -19178005039486018656
+  v4_gioi_han_delta1 76238930055295066654
+  v4_gioi_han_tick 13863 -> 13799
+  v4_gioi_han_sqrt_bang_gioi_han true
+  v4_gioi_han_liquidity 5000000000000000000000
+  v4_vuot_delta0 -1064953638202578264875
+  v4_vuot_delta1 2240287234505234428751
+  v4_vuot_tick -887272
+  v4_vuot_liquidity 0
+
+[PASS] test_Doi100()
+Logs:
+  DOI_100
+  v4_delta0 -100000000000000000000
+  v4_delta1 386504464852413859554
+  v4_sqrtPriceX96 152664063784362697539072016834
+  v4_tick 13118
+  v4_liquidity 2000000000000000000000
+  v4_fg0 19424366702593564909027508304207649
+  v4_fg1 0
+  v4_protocolFee 0 lpFee 3000
+  v3_amount0 100000000000000000000
+  v3_amount1 -386504464852413859554
+  v3_sqrtPriceX96 152664063784362697539072016834
+  v3_tick 13118
+  v3_liquidity 2000000000000000000000
+  v3_fg0 19424366702593564909027508304207649
+  v3_fg1 0
+  v4_alice_phi0 114166166635996399 phi1 0
+  v4_bob_phi0 47945012598715046 phi1 0
+  v4_carol_phi0 137888820765288554 phi1 0
+
+[PASS] test_Donate()
+Logs:
+  DONATE
+  sau_tang_sqrtPriceX96 158456325028528675187087900672
+  sau_tang_tick 13863
+  sau_tang_liquidity 12000000000000000000000
+  sau_tang_fg0 28356863910078205288614550619314017
+  sau_tang_fg1 56713727820156410577229101238628035
+  sau_tang_protocolFee 0 lpFee 3000
+  v4_alice_phi0 166666666666666666 phi1 333333333333333333
+  v4_bob_phi0 833333333333333333 phi1 1666666666666666666
+  v4_carol_phi0 0 phi1 0
+  tick_sau_lenh_gioi_han 13799
+  liquidity_sau_lenh_gioi_han 5000000000000000000000
+  v4_alice_phi0 9589002519743009 phi1 0
+  v4_bob_phi0 47945012598715046 phi1 0
+  v4_carol_phi0 0 phi1 0
+  sau_khi_tang_5_B_tai_mep
+  v4_alice_phi0 0 phi1 1999999999999999999
+  v4_bob_phi0 0 phi1 0
+  v4_carol_phi0 0 phi1 2999999999999999999
+
+[PASS] test_GasV3()
+Logs:
+  GAS_V3
+  v3_gas_doi_100 174934
+
+[PASS] test_GasV4()
+Logs:
+  GAS_V4
+  v4_gas_doi_100 174459
+
+[PASS] test_KiemTra()
+Logs:
+  KIEM_TRA
+  v4_toi_da_moi_tick 11505354575363080317263139282924270
+  v3_toi_da_moi_tick 11505743598341114571880798222544994
+  v3_bang_2_128_chia_29575 true
+  v4_nap_dung_toi_da true
+  v4_nap_toi_da_cong_1_bi_tu_choi true
+
+[PASS] test_LanTheoO()
+Logs:
+  LAN_THEO_O
+  so_lan_doc 24
+  so_lan_ghi 7
+  ghi ticks[13800] o 1
+  ghi ticks[13800] o 2
+  ghi ticks[13200] o 1
+  ghi ticks[13200] o 2
+  ghi slot0
+  ghi liquidity
+  ghi feeGrowthGlobal0X128
+  doc slot0
+  doc liquidity
+  doc feeGrowthGlobal0X128
+  doc tickBitmap[0]
+  doc feeGrowthGlobal1X128
+  doc ticks[13800] o 1
+  doc ticks[13800] o 2
+  doc ticks[13800] o 0
+  doc ticks[13200] o 1
+  doc ticks[13200] o 2
+  doc ticks[13200] o 0
+  so_o_khac_nhau_da_doc 11
+
+[PASS] test_LanTheoOV3()
+Logs:
+  LAN_THEO_O_V3
+  v3_so_lan_ghi 11
+  v3_so_o_khac_nhau_da_ghi 9
+
+[PASS] test_PhiDong()
+Logs:
+  PHI_DONG
+  dong_ban_dau_sqrtPriceX96 158456325028528675187087900672
+  dong_ban_dau_tick 13863
+  dong_ban_dau_liquidity 2000000000000000000000
+  dong_ban_dau_fg0 0
+  dong_ban_dau_fg1 0
+  dong_ban_dau_protocolFee 0 lpFee 0
+  phi_0_delta1 363636363636363636363
+  phi_3000_delta1 362644357552059652632
+  dong_sau_cap_nhat_sqrtPriceX96 158456325028528675187087900672
+  dong_sau_cap_nhat_tick 13863
+  dong_sau_cap_nhat_liquidity 2000000000000000000000
+  dong_sau_cap_nhat_fg0 0
+  dong_sau_cap_nhat_fg1 0
+  dong_sau_cap_nhat_protocolFee 0 lpFee 10000
+  phi_10000_delta1 360327570518653321201
+
+[PASS] test_PhiGiaoThuc()
+Logs:
+  PHI_GIAO_THUC
+  gt_sqrtPriceX96 158456325028528675187087900672
+  gt_tick 13863
+  gt_liquidity 12000000000000000000000
+  gt_fg0 0
+  gt_fg1 0
+  gt_protocolFee 2048500 lpFee 3000
+  delta0 -100000000000000000000
+  delta1 386319181715347849196
+  sau_sqrtPriceX96 152671403605610006830646547125
+  sau_tick 13119
+  sau_liquidity 2000000000000000000000
+  sau_fg0 19402064416225016049687321625377597
+  sau_fg1 0
+  sau_protocolFee 2048500 lpFee 3000
+  protocolFeesAccrued_A 49999999999999999
+  v4_alice_phi0 114035085577813149 phi1 0
+  v4_bob_phi0 47953031492256668 phi1 0
+  v4_carol_phi0 137911882929930184 phi1 0
+  collectProtocolFees 49999999999999999
+  protocolFeesAccrued_A_sau 0
+
+[PASS] test_Rut()
+Logs:
+  RUT
+  bob_delta0 30051945184751353295
+  bob_delta1 0
+  bob_phi0 47945012598715046
+  bob_phi1 0
+  bob_A_nhan_ngay 30051945184751353295
+  tick_13920 gross 0 net 0
+  bitmap_tu_0 0x0000004010000000000000000000000000000000000000000000000000000001
+
+[PASS] test_TrangThai()
+Logs:
+  TRANG_THAI
+  v4_sqrtPriceX96 158456325028528675187087900672
+  v4_tick 13863
+  v4_liquidity 12000000000000000000000
+  v4_fg0 0
+  v4_fg1 0
+  v4_protocolFee 0 lpFee 3000
+  v3_sqrtPriceX96 158456325028528675187087900672
+  v3_tick 13863
+  v3_liquidity 12000000000000000000000
+  v3_fg0 0
+  v3_fg1 0
+  v4_PoolManager_giu_A 513888413002873875325
+  v3_pool_giu_A 513888413002873875325
+  v4_PoolManager_giu_B 2240287234505234428754
+  v3_pool_giu_B 2240287234505234428754
+  v4_bitmap_tu_0 0x0000014010000000000000000000000000000000000000000000000000000001
+  v3_bitmap_tu_0 0x0000014010000000000000000000000000000000000000000000000000000001
+  v4_tick_13800 gross 13000000000000000000000 net 7000000000000000000000
+  v4_vi_the_bob_L 10000000000000000000000
+  v4_cung_khoang_salt_0_L 0
+
+[PASS] test_ViTheMoSau()
+Logs:
+  VI_THE_MO_SAU
+  erin_feeGrowthInside0Last 115792089237316195423570985008687907853269983034156327124960496715261238631866
+  lenh_3_delta1 197460597970093568279
+  v4_erin_phi0 13870220248720912 phi1 0
+  v4_alice_phi0 153036386884717312 phi1 446137872232027445
+  v4_bob_phi0 103593911355110485 phi1 222002169515750269
+  v4_carol_phi0 179499481511451291 phi1 531859958252222286
+
+

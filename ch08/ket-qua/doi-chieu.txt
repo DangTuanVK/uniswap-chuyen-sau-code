@@ -1,0 +1,42 @@
+DIA_CHI  (dia chi CREATE2 = 20 byte cuoi cua keccak256(0xff ++ nguoi trien khai ++ salt ++ keccak256(ma khoi tao)))
+     ghi: salt  12813  dia_chi 0xf33c2F41e9f850786752eEf233d7d2C3b588Bff0  14_bit_thap 11111111110000  khop_cong_thuc: True  khop_co: True  so_lan_thu 12814
+     phi: salt  17750  dia_chi 0x4421058f5fDE5c67956bc50665FfbC5129049080  14_bit_thap 01000010000000  khop_cong_thuc: True  khop_co: True  so_lan_thu 17751
+hoa_hong: salt    610  dia_chi 0x26be56efD987Da636241Fc93032336f5B72c8044  14_bit_thap 00000001000100  khop_cong_thuc: True  khop_co: True  so_lan_thu 611
+    lenh: salt  22743  dia_chi 0xf729D364806817926Ff78D4fF62d2cb428BDc040  14_bit_thap 00000001000000  khop_cong_thuc: True  khop_co: True  so_lan_thu 22744
+so_lan_thu_ky_vong_cho_14_bit: 16384
+
+PHI_THEO_CO  (pool gia 1, L = 1000; phi tra ve tu beforeSwap theo co lenh)
+doi   1 A, phi   500: nhan 998501997253744881 (0.998502)  khop_v4: True
+doi  50 A, phi  3000: nhan 47482973758155927037 (47.482974)  khop_v4: True
+doi 200 A, phi 10000: nhan 165275459098497495826 (165.275459)  khop_v4: True
+
+HOA_HONG  (0,1% tren loai tien khong duoc neu luong)
+vao_co_dinh 10 A: pool tra 9871580343970612988  hoa_hong 9871580343970612  nguoi doi nhan 9861708763626642376  khop_v4: True
+ra_co_dinh 5 B: pool can 5141507476938637234  hoa_hong 5141507476938637  nguoi doi tra 5146648984415575871  khop_v4: True
+
+LENH_GIOI_HAN  (hai lenh ban A, L = 1000 moi lenh, tren [60, 120) va [600, 660))
+gui_A: lenh 1 2986382804598881662 (2.986383)  lenh 2 2906833198311872192 (2.906833)  khop_v4: True
+sau_doi_4_B: tick 69  (lenh 1 can tick >= 120)
+sau_doi_them_8_B: tick 178
+lenh_1: goc 3013380206076239568 (3.013380 B)  phi 9067342646167220 (0.009067 B)  tong 3022447548722406788  khop_v4: True
+gia_ban_trung_binh_lenh_1 = 1.012076 B cho moi A;  gia tai tick 60: 1.006018  tick 120: 1.012072
+huy_lenh_2: tra lai 2906833198311872191  khop_v4: True  (it hon luc gui 1 don vi do lam tron)
+
+PHI_RUT  (hook lay 1% cua moi luong duong ma nguoi goi sap nhan)
+thu_phi: phi cua vi the 29999999999999999  hook 299999999999999  nguoi goi 29700000000000000  khop_v4: True
+rut_het: vi the tra 1009969999999999999945 990128419656029386957  hook 10099699999999999999 9901284196560293869  nguoi goi 999870299999999999946 980227135459469093088  khop_v4: True
+
+TI_GIA_CO_DINH  (hook nhan luong duoc neu, cap dung bang ay cua loai tien kia)
+vao 10 A: -10000000000000000000 10000000000000000000   ra 3 A: 3000000000000000000 -3000000000000000000  dung_1_doi_1: True
+kho_hook: A 1007  B 993  dung: True
+
+GAS  (lenh doi 10 A; so cua chuoi thu)
+  gas_khong_hook 68645  (+0)
+ gas_phi_theo_co 78098  (+9453)
+    gas_hoa_hong 99968  (+31323)
+
+HOOK_HONG  (du lieu loi WrappedError theo ERC-7751)
+bo_chon 0x90bfb865  = keccak('WrappedError(address,bytes4,bytes,bytes)')[:4]: True
+target 0xcc20dd380e2259094a1dca1e433954062e11c280  selector 0x575e24b4 (beforeSwap: 0x575e24b4)
+ly_do 36 byte: 0xca075a87000000000000000000000000000000000000000000000000000000000000002a  (TuChoi(uint256): 0xca075a87  tham so 42 )
+ngu_canh 0xa9e35b2f  (HookCallFailed(): 0xa9e35b2f)

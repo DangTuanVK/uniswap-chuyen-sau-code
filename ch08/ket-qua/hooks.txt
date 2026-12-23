@@ -1,0 +1,133 @@
+No files changed, compilation skipped
+
+Ran 13 tests for ch08/Hooks.t.sol:HooksTest
+[PASS] test_DiaChi()
+Logs:
+  DIA_CHI
+  nguoi_trien_khai 0x7FA9385bE102ac3EAc297483Dd6233D62b3e1496
+  ghi_dia_chi 0xf33c2F41e9f850786752eEf233d7d2C3b588Bff0
+  ghi_salt 12813
+  ghi_14_bit_thap 16368
+  ghi_bam_ma_khoi_tao 0xa71bc56dc12fa1a4f092631903d13d1c3eafdef0c7095eee9ffd4f86e57e046e
+  phi_dia_chi 0x4421058f5fDE5c67956bc50665FfbC5129049080
+  phi_salt 17750
+  phi_14_bit_thap 4224
+  phi_bam_ma_khoi_tao 0x253b3645eff1d68c4bb11d4053af5845e928d417a9a0f9ae7b3e8f7d001bc721
+  hoa_hong_dia_chi 0x26be56efD987Da636241Fc93032336f5B72c8044
+  hoa_hong_salt 610
+  hoa_hong_14_bit_thap 68
+  hoa_hong_bam_ma_khoi_tao 0x977dbab541e70e0ff6f5673bf1cd78986390a516fde9ac5331611bdf8cdf8c55
+  lenh_dia_chi 0xf729D364806817926Ff78D4fF62d2cb428BDc040
+  lenh_salt 22743
+  lenh_14_bit_thap 64
+  lenh_bam_ma_khoi_tao 0xffd0827ae1647dbacf21bbec11c1b081b7a73b9f67d42cd80c0ee1d87cb46056
+  poolId_khong_hook 0xc7a8d7c3313192098ffe689da9fd411c71ad79ef23356858077d51e734fccc22
+  poolId_hook_ghi 0x51a500618a7408e4bf75bf83d3d794bae925afaa3fff2e58389602197ac09fc2
+
+[PASS] test_DiaChiSai()
+Logs:
+  DIA_CHI_SAI
+  trien_khai_bang_new_bi_tu_choi true
+  trien_khai_sai_co_tra_ve_dia_chi_0 true
+  ba_khoa_khong_hop_le_bi_tu_choi true
+
+[PASS] test_GasHoaHong()
+Logs:
+  GAS_HOA_HONG
+  gas_hoa_hong 99968
+
+[PASS] test_GasKhongHook()
+Logs:
+  GAS_KHONG_HOOK
+  gas_khong_hook 68645
+
+[PASS] test_GasPhiTheoCo()
+Logs:
+  GAS_PHI_THEO_CO
+  gas_phi_theo_co 78098
+
+[PASS] test_HoaHong()
+Logs:
+  HOA_HONG
+  khong_hook_vao_co_dinh: -10000000000000000000 9871580343970612988
+  co_hook_vao_co_dinh: -10000000000000000000 9861708763626642376
+  hook_giu_B 9871580343970612
+  hook_giu_A 0
+  khong_hook_ra_co_dinh: -5141507476938637234 5000000000000000000
+  co_hook_ra_co_dinh: -5146648984415575871 5000000000000000000
+  hook_them_A 5141507476938637
+
+[PASS] test_HookHong()
+Logs:
+  HOOK_HONG
+  che_do_0_doi_duoc true
+  che_do_1_bon_byte_dau 0x90bfb86500000000000000000000000000000000000000000000000000000000
+  la_WrappedError true
+  do_dai_du_lieu_loi 292
+  du_lieu_loi 0x90bfb865000000000000000000000000cc20dd380e2259094a1dca1e433954062e11c280575e24b400000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000008000000000000000000000000000000000000000000000000000000000000000e00000000000000000000000000000000000000000000000000000000000000024ca075a87000000000000000000000000000000000000000000000000000000000000002a000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000004a9e35b2f00000000000000000000000000000000000000000000000000000000
+  che_do_1_rut_thanh_khoan_bi_chan true
+  che_do_2_InvalidHookResponse true
+  che_do_0_rut_duoc true
+
+[PASS] test_LanTheo()
+[PASS] test_LenhGioiHan()
+Logs:
+  LENH_GIOI_HAN
+  alice_gui_A_hai_lenh 5893216002910753854
+  pool_liquidity 1000000000000000000000
+  sau_doi_4_B: tick 69 chua_khop
+  sau_doi_them_8_B: tick 178 da_khop
+  lenh_1_nhan_B 3022447548722406788
+  hook_so_du_6909_B 3022447548722406788
+  pool_liquidity_sau_khop 1000000000000000000000
+  lenh_2_da_khop false
+  alice_nhan_B_tu_lenh_1 3022447548722406788
+  alice_nhan_lai_A_tu_lenh_2 2906833198311872191
+
+[PASS] test_PhiRut()
+Logs:
+  PHI_RUT
+  thu_phi: 29700000000000000 0
+  hook_giu_A_sau_thu_phi 299999999999999
+  rut_het: 999870299999999999946 980227135459469093088
+  hook_giu_A 10099999999999999998
+  hook_giu_B 9901284196560293869
+
+[PASS] test_PhiTheoCo()
+Logs:
+  PHI_THEO_CO
+  lpFee_trong_slot0 3000
+  doi_1_A_nhan_B 998501997253744881 phi_trong_su_kien 500
+  doi_50_A_nhan_B 47482973758155927037 phi_trong_su_kien 3000
+  doi_200_A_nhan_B 165275459098497495826 phi_trong_su_kien 10000
+  lpFee_trong_slot0_sau 3000
+
+[PASS] test_ThuTuGoi()
+Logs:
+  THU_TU_GOI
+  1 beforeInitialize sender=hop_dong_thu
+  2 afterInitialize sender=hop_dong_thu
+  3 beforeAddLiquidity sender=hop_dong_thu
+  4 afterAddLiquidity sender=hop_dong_thu
+  5 beforeSwap sender=hop_dong_thu
+  6 afterSwap sender=hop_dong_thu
+  7 beforeDonate sender=hop_dong_thu
+  8 afterDonate sender=hop_dong_thu
+  9 beforeRemoveLiquidity sender=hop_dong_thu
+  10 afterRemoveLiquidity sender=hop_dong_thu
+  11 beforeRemoveLiquidity sender=hop_dong_thu
+  12 afterRemoveLiquidity sender=hop_dong_thu
+  so_lan_goi 12
+
+[PASS] test_TiGiaCoDinh()
+Logs:
+  TI_GIA_CO_DINH
+  pool_liquidity 0
+  vao_co_dinh_10_A: -10000000000000000000 10000000000000000000
+  ra_co_dinh_3_A: 3000000000000000000 -3000000000000000000
+  gia_pool_khong_doi true
+  kho_A_cua_hook 1007000000000000000000
+  kho_B_cua_hook 993000000000000000000
+  lenh_vuot_kho_bi_tu_choi true
+
+

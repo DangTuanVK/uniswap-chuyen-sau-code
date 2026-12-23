@@ -1,0 +1,114 @@
+No files changed, compilation skipped
+
+Ran 10 tests for ch11/UniswapX.t.sol:UniswapXTest
+[PASS] test_DocQuyen()
+Logs:
+  DOC_QUYEN
+  carol_trong_thoi_gian_doc_quyen NoExclusiveOverride
+  bob_khop_alice_nhan_B 20000000000000000000
+  carol_vuot_quyen_alice_nhan_B 20200000000000000000
+  carol_sau_doc_quyen_t_80_alice_nhan_B 19500000000000000000
+
+[PASS] test_DongKy()
+Logs:
+  DONG_KY
+  alice_ky_muc_dau 19500000000000000000
+  do_dai_lenh_ma_hoa 1056
+  bob_khop_alice_nhan_B 19900000000000000000
+  dong_ky_ha_muc InvalidCosignerOutput
+  khoa_khac_dong_ky InvalidCosignature
+  dong_ky_0_t_40_dau_ra 19450000000000000000
+
+[PASS] test_KhopHaiLenh()
+Logs:
+  KHOP_HAI_LENH
+  alice_nhan_B 19500000000000000000
+  dave_nhan_A 9900000000000000000
+  nguoi_khop_loi_A 100000000000000000
+  nguoi_khop_loi_B 500000000000000000
+  pool_v2_khong_doi true
+
+[PASS] test_KhopQuaPool()
+Logs:
+  KHOP_QUA_POOL
+  t_10_khop_that_bai true
+  alice_con_A 1000000000000000000000
+  t_26_alice_nhan_B 19740000000000000000
+  nguoi_khop_con_A 0
+  nguoi_khop_loi_B 3160687941225977
+  v2_du_tru_A 1010000000000000000000
+  v2_du_tru_B 1980256839312058774023
+  gas_khop_qua_pool 269393
+
+[PASS] test_KhopTrucTiep()
+Logs:
+  KHOP_TRUC_TIEP
+  alice_tra_A 10000000000000000000
+  alice_nhan_B 19500000000000000000
+  bob_nhan_A 10000000000000000000
+  bob_tra_B 19500000000000000000
+  gas_khop_truc_tiep 117750
+  bitmap_cua_alice 2
+  alice_con_ETH 0
+  khop_lan_hai InvalidNonce
+
+[PASS] test_Ky()
+Logs:
+  KY
+  chainid 31337
+  permit2 0xF62849F9A0B5Bf2913b396098F7c7019b51A820a
+  reactor 0x5991A2dF15A8F6A256D3Ec51E99254Cd3fb576A9
+  alice 0xe05fcC23807536bEe418f142D19fa0d21BB0cfF7
+  tokenA 0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f
+  tokenB 0x2e234DAe75C793f67A35089C9d99245E1C58470b
+  kieu_nhan_chung DutchOrder witness)DutchOrder(OrderInfo info,uint256 decayStartTime,uint256 decayEndTime,address inputToken,uint256 inputStartAmount,uint256 inputEndAmount,DutchOutput[] outputs)DutchOutput(address token,uint256 startAmount,uint256 endAmount,address recipient)OrderInfo(address reactor,address swapper,uint256 nonce,uint256 deadline,address additionalValidationContract,bytes additionalValidationData)TokenPermissions(address token,uint256 amount)
+  bam_info 0xe1f7c122f0ebca95935affd04b4b5e05dfd24b6e853293500bf3bd3e78ac6304
+  bam_dau_ra 0x99bb577d89a0f494d0e358e41611dd62e303b60c286b34ba7916b6b0e457e385
+  bam_lenh 0x285011b4e77542c16d3bad7f86d07ab7438ad3a587aa999051a46e02630b0a38
+  bam_lenh_khop_thu_vien true
+  domain_separator 0xd5a17abc3865df5c1400c0299bd4ce2eefc8114aec5f9d3dded1745783e57b98
+  digest 0x63bd51c51f09a18e1db9297f95330ce9936c089cb02f8a27482843593d066266
+  v 27
+  r 0x19378de1dcb329fd86ae17b9e9a500c77777753925bae8c4656f99ffbe9ab690
+  s 0x309fdc3f84ff58557e7ebea7e7be4477204bcc124225f4dd761ae0b747f2ca48
+  do_dai_lenh_ma_hoa 640
+  sua_luong_cuoi InvalidSigner
+  reactor_trong_lenh_khac_reactor_nhan InvalidReactor
+
+[PASS] test_LanTheo()
+[PASS] test_PhanRa()
+Logs:
+  PHAN_RA
+  t 0 dau_vao 10000000000000000000 dau_ra 20000000000000000000
+  t 10 dau_vao 10000000000000000000 dau_ra 19900000000000000000
+  t 26 dau_vao 10000000000000000000 dau_ra 19740000000000000000
+  t 50 dau_vao 10000000000000000000 dau_ra 19500000000000000000
+  t 99 dau_vao 10000000000000000000 dau_ra 19010000000000000000
+  t 100 dau_vao 10000000000000000000 dau_ra 19000000000000000000
+  t 200 dau_vao 10000000000000000000 dau_ra 19000000000000000000
+  t 201 SignatureExpired
+  truoc_khi_bat_dau_dau_ra 20000000000000000000
+  bitmap_cua_alice 0
+
+[PASS] test_PhiGiaoThuc()
+Logs:
+  PHI_GIAO_THUC
+  so_dau_ra 2
+  alice_nhan_B 19500000000000000000
+  quy_nhan_B 9750000000000000
+  bob_tra_B 19509750000000000000
+  phi_6_phan_van FeeTooLarge
+  bob_doi_bo_dieu_khien UNAUTHORIZED
+
+[PASS] test_UuTien()
+Logs:
+  UU_TIEN
+  khoi_99 OrderNotFillable
+  gia_gas_duoi_phi_co_so InvalidGasPrice
+  phi_uu_tien 500 dau_ra 19500000000000000000
+  phi_uu_tien 51000 dau_ra 19597500000000000000
+  phi_uu_tien 201000 dau_ra 19890000000000000000
+  bob_khop_alice_nhan_B 19597500000000000000
+  khop_lan_hai OrderAlreadyFilled
+
+

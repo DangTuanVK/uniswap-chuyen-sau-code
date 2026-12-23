@@ -1,0 +1,10 @@
+11c11
+< contract UniswapV2PairGoc is IUniswapV2Pair, UniswapV2ERC20 {
+---
+> contract UniswapV2PairSua is IUniswapV2Pair, UniswapV2ERC20 {
+180,181c180,181
+<         uint balance0Adjusted = balance0.mul(1000).sub(amount0In.mul(3));
+<         uint balance1Adjusted = balance1.mul(1000).sub(amount1In.mul(3));
+---
+>         uint balance0Adjusted = balance0.mul(1000).sub(amount0In.mul(5));
+>         uint balance1Adjusted = balance1.mul(1000).sub(amount1In.mul(5));

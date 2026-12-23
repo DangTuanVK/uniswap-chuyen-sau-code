@@ -1,0 +1,52 @@
+
+[PASS] test_BaoGia()
+Logs:
+  BAO_GIA
+  bao_gia_100_A_ra_B 386504464852413859554
+  gas_cua_loi_goi_bao_gia 185114
+  gia_pool_khong_doi true
+  bao_gia_de_nhan_50_B_can_A 12563787395589691832
+  do_dai_duong_di_mot_pool 43
+  bao_gia_theo_duong_di 386504464852413859554
+  lenh_that_ra_B 386504464852413859554
+
+[PASS] test_DuongDi()
+Logs:
+  DUONG_DI
+  do_dai_hai_pool 66
+  con_nhieu_pool true
+  pool_dau_dung_token true
+  pool_dau_phi 3000
+  sau_skipToken_do_dai 43
+  sau_skipToken_con_nhieu_pool false
+  pool_ke_phi 500
+
+[PASS] test_GopLoiGoi()
+Logs:
+  GOP_LOI_GOI
+  ket_qua_loi_goi_dau 386504464852413859554
+  erin_nhan_B 966261162131034648
+  dave_nhan_B 385538203690282824906
+  router_con_B 0
+  dave_tra_A 100000000000000000000
+
+[PASS] test_LuongVaThanhKhoan()
+Logs:
+  LUONG_VA_THANH_KHOAN
+  vi_the_bob_token0 14070274318513004416
+  vi_the_bob_token1 63532441712745888879
+  thanh_khoan_tu_hai_luong 9999999999999999999482
+  thanh_khoan_khi_thua_token1 9999999999999999999482
+
+[PASS] test_TickLens()
+Logs:
+  TICK_LENS
+  tu 0 so_tick 4
+    tick 13920 liquidityNet -10000 liquidityGross 10000
+    tick 13800 liquidityNet 7000 liquidityGross 13000
+    tick 13200 liquidityNet 3000 liquidityGross 3000
+    tick 0 liquidityNet 2000 liquidityGross 2000
+  tu 1 so_tick 1
+    tick 27720 liquidityNet -2000 liquidityGross 2000
+
+

@@ -1,0 +1,53 @@
+
+[PASS] test_BaoGiaDuongDi()
+Logs:
+  BAO_GIA_DUONG_DI
+  bao_gia_100_A_ra_B 386504464852413859554
+  gas_uoc_luong 122050
+  bao_gia_can_A_de_nhan_50_B 12563787395589691832
+
+[PASS] test_DiemDiaChi()
+Logs:
+  DIEM_DIA_CHI
+  PoolManager_mainnet 174
+  Permit2 0
+  dia_chi_4444_o_dau_va_cuoi 88
+
+[PASS] test_DocTrangThai()
+Logs:
+  DOC_TRANG_THAI
+  tick_13800_liquidityGross 13000000000000000000000
+  tick_13800_liquidityNet 7000000000000000000000
+  bitmap_tu_0
+  0x0000014010000000000000000000000000000000000000000000000000000001
+  bitmap_tu_1
+  0x0000000000004000000000000000000000000000000000000000000000000000
+  feeGrowthGlobal0 0
+  feeGrowthGlobal1 0
+  thanh_khoan_vi_the_token_2 10000000000000000000000
+  getPositionLiquidity_cua_posm 10000000000000000000000
+  feeGrowthOutside_13800 0 0
+
+[PASS] test_GiayPhepNFT()
+Logs:
+  GIAY_PHEP_NFT
+  nguoi_duoc_cap_truoc 0x0000000000000000000000000000000000000000
+  bitmap_nonce_tu_0_truoc 0
+  nguoi_duoc_cap_la_bob true
+  bitmap_nonce_tu_0_sau 128
+  nop_lai NonceAlreadyUsed
+  bitmap_sau_khi_huy_nonce_9 640
+  chu_ky_nonce_9 NonceAlreadyUsed
+  qua_han SignatureDeadlineExpired
+
+[PASS] test_GopVaKhoiTao()
+Logs:
+  GOP_VA_KHOI_TAO
+  tick_tra_ve_cua_initializePool 13863
+  token_moi 4
+  chu_token_moi_la_bob true
+  thanh_khoan_pool_moi 1000000000000000000000
+  goi_lai_initializePool_tra_ve 8388607
+  gia_giu_nguyen true
+
+

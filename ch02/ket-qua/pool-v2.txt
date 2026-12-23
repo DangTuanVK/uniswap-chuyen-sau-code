@@ -1,0 +1,93 @@
+No files changed, compilation skipped
+
+Ran 10 tests for ch02/PoolV2.t.sol:PoolV2Test
+[PASS] test_FlashSwap()
+Logs:
+  FLASH_SWAP
+  vay_B 500000000000000000000
+  phai_tra_B 501504513540621865597
+  phi_B 1504513540621865597
+  so_du_trong_callback 501504513540621865597
+  du_tru_0_sau 1000000000000000000000
+  du_tru_1_sau 4001504513540621865597
+
+[PASS] test_GiaTichLuy()
+Logs:
+  GIA_TICH_LUY
+  tich_luy_ban_dau 0
+  gia_600s_dau_x1e6 4000000
+  gia_moi_x1e6 3306686
+  gia_300s_sau_x1e6 3306686
+  gia_trung_binh_900s_x1e6 3768895
+
+[PASS] test_NapLanDau()
+Logs:
+  NAP_LAN_DAU
+  du_tru_0 1000000000000000000000
+  du_tru_1 4000000000000000000000
+  lp_alice 1999999999999999999000
+  lp_khoa_o_dia_chi_0 1000
+  tong_cung_lp 2000000000000000000000
+
+[PASS] test_NguoiNapDauTien()
+Logs:
+  NGUOI_NAP_DAU_TIEN
+  lp_ke_tan_cong 1
+  tong_cung_lp 1001
+  token_A_moi_don_vi_lp 999000999000999001
+  ke_tan_cong_rut_duoc_A 999000999000999001
+  bi_khoa_vinh_vien_A 999000999000999001999
+
+[PASS] test_PhiChoNguoiCungCap()
+Logs:
+  PHI_CHO_NGUOI_CUNG_CAP
+  bob_nhan_lai_A 99455066845952190870
+  bob_mat_A 544933154047809130
+  alice_rut_A 1000544933154047808629
+  alice_rut_B 3999999999999999998000
+  con_lai_trong_pool_A 501
+  con_lai_trong_pool_B 2000
+
+[PASS] test_PhiGiaoThuc()
+Logs:
+  PHI_GIAO_THUC
+  kLast_x1e-36 4000000
+  can_k_truoc 2000000000000000000000
+  can_k_sau 2000272783070532703213
+  tong_cung_truoc 2000000000000000000000
+  lp_duc_cho_kho 45458678273016505
+  ti_le_kho_x1e12 22728822
+  tang_can_k_x1e12 136372935
+
+[PASS] test_Swap100A()
+Logs:
+  SWAP_100_A
+  luong_ra_B 362644357552059652632
+  du_tru_0_sau 1100000000000000000000
+  du_tru_1_sau 3637355642447940347368
+  k_truoc 4000000
+  k_sau_x1e6 4001091206692
+
+[PASS] test_SwapQuaRouter()
+Logs:
+  SWAP_QUA_ROUTER
+  luong_vao 100000000000000000000
+  luong_ra 362644357552059652632
+
+[PASS] test_SwapSoNho()
+Logs:
+  SWAP_SO_NHO
+  lp_alice 1000
+  du_tru_0_sau 1100
+  du_tru_1_sau 3638
+  k_sau 4001800
+
+[PASS] test_ViDuWhitepaper()
+Logs:
+  VI_DU_WHITEPAPER
+  co_phan_ban_dau_s1 10000000000000000000
+  du_tru_ETH 1500000000000000000
+  du_tru_DAI 96000000000000000000
+  co_phan_duc_cho_kho_sm 285714285714285714
+
+

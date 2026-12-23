@@ -1,0 +1,53 @@
+CHU_KY  (PermitSingle: Alice cap cho Bob han muc 500 A)
+dia_chi_tu_khoa_0xA11CE 0xe05fcc23807536bee418f142d19fa0d21bb0cff7  khop: True
+typehash: mien True  chi tiet True  don True
+domain_separator 0xdafb48229938c280dce51737d439ee1119dad49e63c1705ed6a2e4673112aa6f  khop: True
+hash_chi_tiet 0xb0b95110724d08b4bfc25ac2e89097d4ecc9a694a14a2d71e9c5b58c74fb75b7
+struct_hash 0xc2b9e157226edbf07f58b548baa07466c3c4a38ce634c0906fc5795edd3d1677  khop: True
+digest 0x4bc42d5dffd9bd8d1a0b1abe9d41f0aebb584122adf60fd9553eceea1f1e8b3b  khop: True
+nguoi_ky_khoi_phuc 0xe05fcc23807536bee418f142d19fa0d21bb0cff7  la_alice: True
+s_o_nua_thap: True
+chu_ky_gon_vs 0xc03813d0de7fadb0ca706624c15d05236b43ba1ae2d6a70248ab99d54d49da56  (bit cao nhat = v - 27 = 1 )
+thoi_han: expiration - now = 30 ngay;  sigDeadline - now = 3600 giay
+
+O_LUU_TRU  (PackedAllowance: nonce 48 bit | expiration 48 bit | amount 160 bit)
+sau_permit 0x100006b715f0000000000000000000000001b1ae4d6e2ef500000
+giai_ma: amount 500000000000000000000  expiration 1802592000  nonce 1
+
+BITMAP  (nonce = tu * 256 + bit)
+nonce 5: tu 0, bit 5, tu sau khi bat = 32
+nonce 3: tu 0, bit 3, tu sau khi bat = 40
+nonce 263: tu 1, bit 7, tu sau khi bat = 128
+nonce 9: tu 0, bit 9, tu sau khi bat = 552
+khop: True
+transfer_typehash khop: True
+chuoi_kieu_nhan_chung PermitWitnessTransferFrom(TokenPermissions permitted,address spender,uint256 nonce,uint256 deadline,Lenh witness)Lenh(uint256 ma)TokenPermissions(address token,uint256 amount)
+witness_typehash khop: True  witness khop: True
+
+BA_CHANG  (10 A -> B tren v2 -> C tren v3 -> D tren v4)
+v2: B = 19743160687941225977 (19.743161)  khop: True
+v2: du tru sau 1010000000000000000000 1980256839312058774023  khop: True
+v3: C = 19680057396918115750 (19.680057)  khop: True
+v4: D = 19617168136788238454 (19.617168)  khop: True
+ti_gia_ca_duong: 1.961717 D cho 1 A;  ba muc phi 0,3%: 0.991027
+commands 0a080010 -> ['0xa', '0x8', '0x0', '0x10']
+
+CO  commands 8a080010 -> ['cho phep loi, 0xa', '0x8', '0x0', '0x10']
+doi_2_A_tren_v2 3980063752876763733  khop: True
+
+PHI_GIAO_DIEN  (10 B -> C tren v3, PAY_PORTION 25 phan van, SWEEP)
+C = 9969006090092817746  erin 24922515225232044  alice 9944083574867585702  khop: True
+
+DI_CHUYEN  (v3 [-600, 600) -> v4 [-1200, 1200), gia 1)
+v3_L 3383749980973837142785  khop: True
+rut_tu_v3 99999999999999999999 99999999999999999999
+v4_L 1717249943619917122368  khop: True
+v4_can 99999999999999999999 99999999999999999999  du 0 0  khop: True
+
+KICH_CO  (ma chay, byte; gioi han EIP-170 la 24576)
+UniversalRouter 19521
+Permit2 9152
+gas_ba_chang 349957
+
+NGUOI_NHAN_KHONG  (to = address(0) trong permitTransferFrom)
+bob_nhan 0  dia_chi_0_nhan 4000000000000000000

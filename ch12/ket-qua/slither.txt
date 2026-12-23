@@ -1,0 +1,14 @@
+Detector: reentrancy-eth
+Reentrancy in KhoDoiCoLoi.rut(uint256) (ch12/slither/ViDuLoi.sol#14-19):
+	External calls:
+	- (ok,None) = msg.sender.call{value: luong}() (ch12/slither/ViDuLoi.sol#16)
+--
+Detector: solc-version
+Version constraint 0.8.20 contains known severe issues (https://solidity.readthedocs.io/en/latest/bugs.html)
+	- VerbatimInvalidDeduplication
+	- FullInlinerNonExpressionSplitArgumentEvaluationOrder
+--
+Detector: low-level-calls
+Low level call in KhoDoiCoLoi.rut(uint256) (ch12/slither/ViDuLoi.sol#14-19):
+	- (ok,None) = msg.sender.call{value: luong}() (ch12/slither/ViDuLoi.sol#16)
+Reference: https://github.com/crytic/slither/wiki/Detector-Documentation#low-level-calls

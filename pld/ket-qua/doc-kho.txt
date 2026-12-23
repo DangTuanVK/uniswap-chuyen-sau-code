@@ -1,0 +1,46 @@
+$ grep -rn "function swap(" --include=*.sol v2-core/contracts v3-core/contracts v4-core/src | grep -v interfaces
+v2-core/contracts/UniswapV2Pair.sol:159:    function swap(uint amount0Out, uint amount1Out, address to, bytes calldata data) external lock {
+v3-core/contracts/UniswapV3Pool.sol:596:    function swap(
+v3-core/contracts/test/TestUniswapV3SwapPay.sol:10:    function swap(
+v4-core/src/PoolManager.sol:185:    function swap(PoolKey memory key, IPoolManager.SwapParams memory params, bytes calldata hookData)
+v4-core/src/libraries/Pool.sol:279:    function swap(State storage self, SwapParams memory params)
+v4-core/src/test/PoolSwapTest.sol:34:    function swap(
+v4-core/src/test/ProxyPoolManager.sol:110:    function swap(PoolKey memory key, IPoolManager.SwapParams memory params, bytes calldata hookData)
+v4-core/src/test/SwapRouterNoChecks.sol:27:    function swap(PoolKey memory key, IPoolManager.SwapParams memory params) external payable {
+
+$ git -C v3-core log --format="%h %ad %s" --date=short -S"<= balance0(), IIA" -- contracts/UniswapV3Pool.sol
+a4fb75c 2021-03-01 fix swap underpayment bug
+
+$ git -C v2-core blame -L 180,182 --date=short contracts/UniswapV2Pair.sol
+b742e925 contracts/UniswapV2Exchange.sol (2020-02-17 180)         uint balance0Adjusted = balance0.mul(1000).sub(amount0In.mul(3));
+b742e925 contracts/UniswapV2Exchange.sol (2020-02-17 181)         uint balance1Adjusted = balance1.mul(1000).sub(amount1In.mul(3));
+b742e925 contracts/UniswapV2Exchange.sol (2020-02-17 182)         require(balance0Adjusted.mul(balance1Adjusted) >= uint(_reserve0).mul(_reserve1).mul
+
+$ git -C v4-core diff --stat b619b671 v4.0.0 -- src | tail -1
+ 5 files changed, 10 insertions(+), 3 deletions(-)
+
+$ cast sig "swap(uint256,uint256,address,bytes)"
+0x022c0d9f
+$ cast sig-event "Swap(address,uint256,uint256,uint256,uint256,address)"
+0xd78ad95fa46c994b6551d0da85fc275fe613ce37657fb8d5e3d130840159d822
+$ cast sig "CurrencyNotSettled()"
+0x5212cba1
+$ cast --to-base 79228162514264337593543950336 16   # sqrtPriceX96 của giá 1
+0x1000000000000000000000000
+
+$ (cd v4-core && FOUNDRY_FFI=false forge test --match-contract SyncTest)
+Ran 12 tests for test/Sync.t.sol:SyncTest
+[PASS] test_settle_balanceInPool_shouldNotApplyDelta()
+[PASS] test_settle_failsWithNativeERC20IfNotSyncedInOrder(uint256)
+[PASS] test_settle_native_afterERC20Sync_succeeds(uint256,uint256)
+[PASS] test_settle_noBalanceInPool_shouldNotApplyDelta()
+[PASS] test_settle_nonNative_withoutSync_loseFunds()
+[PASS] test_settle_payOnBehalf(address,uint256)
+[PASS] test_settle_twice_doesNotApplyDelta(uint256)
+[PASS] test_settle_withNoStartingBalance()
+[PASS] test_settle_withStartingBalance()
+[PASS] test_sync_balanceIsNonzero()
+[PASS] test_sync_balanceIsZero()
+[PASS] test_sync_multiple_unlocked()
+Suite result: ok. 12 passed; 0 failed; 0 skipped
+Ran 1 test suite: 12 tests passed, 0 failed, 0 skipped (12 total tests)

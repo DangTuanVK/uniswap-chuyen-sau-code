@@ -1,0 +1,8 @@
+# sinh bởi tao-remapping.sh, chứa đường dẫn tuyệt đối của máy
+remappings.txt
+out/
+cache/
+ch12/cu/remappings.txt
+ch12/cu/out/
+ch12/cu/cache/
+pld/v2-sua/

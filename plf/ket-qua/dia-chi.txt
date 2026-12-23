@@ -1,0 +1,122 @@
+Dia chi trien khai. Ngay chay: 2026-12-18
+nguon universal-router 2fc038e 2026-12-14
+nguon v3-periphery 24ccf01 2026-10-23
+nguon UniswapX 4003bedf 2026-12-08
+
+## Ethereum (chain id 1)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2
+v2Factory                  0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f
+v3Factory                  0x1F98431c8aD98523631AE4a59f267346ea31F984
+v4PoolManager              0x000000000004444c5dc75cB358380D2e3dE08A90
+v3NFTPositionManager       0xC36442b4a4522E871399CD717aBDD847Ab11FE88
+v4PositionManager          0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e
+UniversalRouterV2          0x66a9893cc07d91d95644aedd05d03f95e1dba8af
+UniversalRouter moi nhat   0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85 (UniversalRouterV2_1_2)
+
+## Optimism (chain id 10)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0x4200000000000000000000000000000000000006
+v2Factory                  0x0c3c1c532F1e39EdF36BE9Fe0bE1410313E074Bf
+v3Factory                  0x1F98431c8aD98523631AE4a59f267346ea31F984
+v4PoolManager              0x9a13F98Cb987694C9F086b1F5eB990EeA8264Ec3
+v3NFTPositionManager       0xC36442b4a4522E871399CD717aBDD847Ab11FE88
+v4PositionManager          0x3C3Ea4B57a46241e54610e5f022E5c45859A1017
+UniversalRouterV2          0x851116d9223fabed8e56c0e6b8ad0c31d98b3507
+UniversalRouter moi nhat   0xC09255D86DB563cBc11C2fCf4a0C512e160111B4 (UniversalRouterV2_1_2)
+
+## BNB Chain (chain id 56)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0xbb4CdB9CBd36B01bD1cBaEBF2De08d9173bc095c
+v2Factory                  0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6
+v3Factory                  0xdB1d10011AD0Ff90774D0C6Bb92e5C5c8b4461F7
+v4PoolManager              0x28e2Ea090877bF75740558f6BFB36A5ffeE9e9dF
+v3NFTPositionManager       0x7b8A01B39D58278b5DE7e48c8449c9f4F5170613
+v4PositionManager          0x7A4a5c919aE2541AeD11041A1AEeE68f1287f95b
+UniversalRouterV2          0x1906c1d672b88cd1b9ac7593301ca990f94eae07
+UniversalRouter moi nhat   0xDc264714F68d84CF29BC605589405E78bDBE7C9f (UniversalRouterV2_1_2)
+
+## Unichain (chain id 130)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0x4200000000000000000000000000000000000006
+v2Factory                  0x1F98400000000000000000000000000000000002
+v3Factory                  0x1F98400000000000000000000000000000000003
+v4PoolManager              0x1F98400000000000000000000000000000000004
+v3NFTPositionManager       0x943e6e07a7E8E791dAFC44083e54041D743C46E9
+v4PositionManager          0x4529A01c7A0410167c5740C487A8DE60232617bf
+UniversalRouterV2          0xef740bf23acae26f6492b10de645d6b98dc8eaf3
+UniversalRouter moi nhat   0xD1b797D92d87B688193A2B976eFc8D577D204343 (UniversalRouterV2_1_2)
+
+## Polygon (chain id 137)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0x0d500B1d8E8eF31E21C99d1Db9A6444d3ADf1270
+v2Factory                  0x9e5A52f57b3038F1B8EeE45F28b3C1967e22799C
+v3Factory                  0x1F98431c8aD98523631AE4a59f267346ea31F984
+v4PoolManager              0x67366782805870060151383F4BbFF9daB53e5cD6
+v3NFTPositionManager       0xC36442b4a4522E871399CD717aBDD847Ab11FE88
+v4PositionManager          0x1Ec2eBf4F37E7363FDfe3551602425af0B3ceef9
+UniversalRouterV2          0x1095692a6237d83c6a72f3f5efedb9a670c49223
+UniversalRouter moi nhat   0xDc264714F68d84CF29BC605589405E78bDBE7C9f (UniversalRouterV2_1_2)
+
+## Base (chain id 8453)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0x4200000000000000000000000000000000000006
+v2Factory                  0x8909Dc15e40173Ff4699343b6eB8132c65e18eC6
+v3Factory                  0x33128a8fC17869897dcE68Ed026d694621f6FDfD
+v4PoolManager              0x498581fF718922c3f8e6A244956aF099B2652b2b
+v3NFTPositionManager       0x03a520b32C04BF3bEEf7BEb72E919cf822Ed34f1
+v4PositionManager          0x7C5f5A4bBd8fD63184577525326123B519429bDc
+UniversalRouterV2          0x6ff5693b99212da76ad316178a184ab56d299b43
+UniversalRouter moi nhat   0xd6145b2D3F379919E8CdEda7B97e37c4b2Ca9c40 (UniversalRouterV2_1_2)
+
+## Arbitrum One (chain id 42161)
+permit2                    0x000000000022D473030F116dDEE9F6B43aC78BA3
+weth9                      0x82aF49447D8a07e3bd95BD0d56f35241523fBab1
+v2Factory                  0xf1D7CC64Fb4452F05c498126312eBE29f30Fbcf9
+v3Factory                  0x1F98431c8aD98523631AE4a59f267346ea31F984
+v4PoolManager              0x360E68faCcca8cA495c1B759Fd9EEe466db9FB32
+v3NFTPositionManager       0xC36442b4a4522E871399CD717aBDD847Ab11FE88
+v4PositionManager          0xd88F38F930b7952f2DB2432Cb002E7abbF3dD869
+UniversalRouterV2          0xa51afafe0263b40edaef0df8781ea9aa03e381a3
+UniversalRouter moi nhat   0x2d01411773c8C24805306E89A41F7855C3c4Fe65 (UniversalRouterV2_1_2)
+
+## v3-periphery/deploys.md (Mainnet, Polygon, Optimism, Arbitrum)
+UniswapV3Factory           0x1F98431c8aD98523631AE4a59f267346ea31F984
+SwapRouter                 0xE592427A0AEce92De3Edee1F18E0157C05861564
+Quoter                     0xb27308f9F90D607463bb33eA1BeBb41C27CE5AB6
+NonfungiblePositionManager 0xC36442b4a4522E871399CD717aBDD847Ab11FE88
+TickLens                   0xbfd8137f7d1516D3ea5cA83523914859ec47F573
+V3Migrator                 0xA5644E29708357803b5A882D272c41cC0dF92B34
+
+## UniswapX/README.md (Ethereum mainnet)
+V2 Dutch Order Reactor         0x00000011F84B9aa48e5f8aA8B9897600006289Be
+V3 Dutch Order Reactor         0x0000000015757c461808EA25Eb309638B62681cf
+Exclusive Dutch Order Reactor  0x6000da47483062A0D734Ba3dc7576Ce6A0B645C4
+OrderQuoter                    0x54539967a06Fc0E3C3ED0ee320Eb67362D13C5fF
+Permit2                        0x000000000022D473030F116dDEE9F6B43aC78BA3
+
+## Kiem tren Ethereum mainnet: khoi 26656251, 2026-12-18 09:10:47 UTC, rpc https://ethereum-rpc.publicnode.com
+UniswapV2Factory             0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f  ma chay 13859 byte
+UniswapV2Router02            0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D  ma chay 21943 byte
+UniswapV3Factory             0x1F98431c8aD98523631AE4a59f267346ea31F984  ma chay 24535 byte
+SwapRouter (v3)              0xE592427A0AEce92De3Edee1F18E0157C05861564  ma chay 12070 byte
+NonfungiblePositionManager   0xC36442b4a4522E871399CD717aBDD847Ab11FE88  ma chay 24384 byte
+PoolManager (v4)             0x000000000004444c5dc75cB358380D2e3dE08A90  ma chay 24009 byte
+PositionManager (v4)         0xbD216513d74C8cf14cf4747E6AaA6420FF64ee9e  ma chay 23877 byte
+Permit2                      0x000000000022D473030F116dDEE9F6B43aC78BA3  ma chay 9152 byte
+UniversalRouterV2            0x66a9893cc07d91d95644aedd05d03f95e1dba8af  ma chay 19499 byte
+UniversalRouter moi nhat     0x23617e59A5925b2A4Bf75d73ff6711cD0b29De85  ma chay 24380 byte
+V2DutchOrderReactor          0x00000011F84B9aa48e5f8aA8B9897600006289Be  ma chay 13220 byte
+ExclusiveDutchOrderReactor   0x6000da47483062A0D734Ba3dc7576Ce6A0B645C4  ma chay 12317 byte
+V3DutchOrderReactor          0x0000000015757c461808EA25Eb309638B62681cf  ma chay 17206 byte
+WETH9                        0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2  ma chay 3124 byte
+
+Doi chieu cheo (hop dong nay tro toi hop dong kia):
+UniswapV2Router02.factory()            0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f  khop: True
+UniswapV2Router02.WETH()               0xC02aaA39b223FE8D0A0e5C4F27eAD9083C756Cc2  khop: True
+SwapRouter.factory()                   0x1F98431c8aD98523631AE4a59f267346ea31F984  khop: True
+NonfungiblePositionManager.factory()   0x1F98431c8aD98523631AE4a59f267346ea31F984  khop: True
+PositionManager.poolManager()          0x000000000004444c5dc75cB358380D2e3dE08A90  khop: True
+PositionManager.permit2()              0x000000000022D473030F116dDEE9F6B43aC78BA3  khop: True
+V2DutchOrderReactor.permit2()          0x000000000022D473030F116dDEE9F6B43aC78BA3  khop: True
+moi dia chi deu co ma chay; moi doi chieu cheo deu khop

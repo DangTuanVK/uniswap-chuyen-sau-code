@@ -1,0 +1,17 @@
+
+[PASS] test_TokenKhongTraVe()
+Logs:
+  TOKEN_KHONG_TRA_VE
+  transfer_thanh_cong true
+  do_dai_du_lieu_tra_ve 0
+  nhan 90661089388014913158
+
+[PASS] test_TokenThuPhi()
+Logs:
+  TOKEN_THU_PHI
+  du_tru_token_phi_sau_nap 990000000000000000000
+  gui_100_token_phi_pool_nhan_sau_phi 99000000000000000000
+  nhan_token_B 90661089388014913158
+  k_sau true
+
+

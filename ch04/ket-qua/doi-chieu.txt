@@ -1,0 +1,55 @@
+TRANG_THAI
+tick_hien_tai 13863  thanh_khoan 12000
+liquidityNet {0: 2000, 13200: 3000, 13800: 7000, 13920: -10000, 27720: -2000}
+bitmap_tu 0 cac_bit [0, 220, 230, 232]  hex 0x0000014010000000000000000000000000000000000000000000000000000001
+bitmap_tu 1 cac_bit [206]  hex 0x0000000000004000000000000000000000000000000000000000000000000000
+tick_chia_60 {0: 0, 13200: 220, 13800: 230, 13920: 232, 27720: 462}
+vi_the_alice: token0 = 499.818139  token1 = 2000.000000
+vi_the_bob: token0 = 14.070274  token1 = 63.532442
+vi_the_carol: token0 = 0.000000  token1 = 176.754793
+tong_token0 513888413002873875325  tong_token1 2240287234505234428754
+khop_so_du_pool True True
+
+DOI_100  (zeroForOne, luong vao co dinh 100 token0, phi 0,3%)
+buoc  tick_ke  L       can_gia_dau      can_gia_cuoi     vao            phi          ra              cham_tick
+   1    13800  12000  2.000000000000  1.993646755829     19.120471    0.057534     76.238930  True
+   2    13200   5000  1.993646755829  1.934728491565     76.375086    0.229815    294.591321  True
+   3        0   2000  1.934728491565  1.926891384826      4.204443    0.012651     15.674213  False
+amount0 100000000000000000000  amount1 -386504464852413859554
+sqrtPriceX96_cuoi 152664063784362697539072016834  tick_cuoi 13118  L_cuoi 2000
+gia_dau 4.0  gia_cuoi 3.712910409  ti_le_doi_trung_binh 3.865044649
+tong_phi 300000000000000001  =  0.299999999999999989
+feeGrowthGlobal0X128 19424366702593564909027508304207649
+khop_pool: ra True sqrt True tick True feeGrowth True
+phi_moi_don_vi_thanh_khoan_tung_buoc_x1e18: ['4794501259871.505', '45962940255096.188', '6325641803030.511']
+
+GIOI_HAN_GIA  (dung tai tick 13800)
+amount0 19178005039486018656  amount1 -76238930055295066654  tick 13799  L 5000
+khop_pool: True True True
+
+LUONG_RA_CO_DINH  (rut dung 50 token1)
+amount0 12563787395589691832  amount1 -50000000000000000000  tick 13821
+khop_pool: True True
+
+SO_SANH  (cung lenh doi 100 token0, phi 0,3%)
+chi_vi_the_rong_L_2000               ra =   362.644358  gia_cuoi = 3.307589
+ba_vi_the                            ra =   386.504465  gia_cuoi = 3.712910
+mot_vi_the_L_12000_tren_[0,27720]    ra =   392.281588  gia_cuoi = 3.870308
+v2_du_tru_1000_4000: 362.644358
+
+BITMAP  (ban Python cua nextInitializedTickWithinOneWord, khoang cach tick 1)
+tim 231 xuong -> (230, True)
+tim 229 xuong -> (220, True)
+tim 219 xuong -> (0, True)
+tim -1 xuong -> (-256, False)
+tim 232 len -> (255, False)
+tim 255 len -> (462, True)
+vi_tri(tick 13800 / 60 = 230): (0, 230)  vi_tri(462): (1, 206)  vi_tri(-1): (-1, 255)
+
+BAI_TOAN
+bai1: can_gia_tick_13800 = 1.993646755829  1/can = 0.501593372585  vao_toi_da = 19.120471  ra = 76.238930
+bai1: phi = vao * 3000/997000 = 0.057534
+bai3: vao_toi_tick_13200 = 95.782905  ra = 370.830251
+bai3: vao_toi_tick_0 = 1064.953638  ra = 2240.287235  so_buoc 3  L_cuoi 0
+bai4: doi_5000: amount0 = 1064.953638  amount1 = -2240.287235  so_buoc 61  tick_cuoi -887272  sqrt_cuoi == MIN+1: True
+bai4: cac_buoc_sau_khi_het_thanh_khoan: [(-15360, False, 0), (-30720, False, 0), (-46080, False, 0), (-61440, False, 0), (-76800, False, 0)] ...

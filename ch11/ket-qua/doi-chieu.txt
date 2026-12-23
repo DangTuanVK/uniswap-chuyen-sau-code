@@ -1,0 +1,68 @@
+KY  (lenh Dutch: Alice ban 10 A, doi 20 B giam ve 19 B trong 100 giay)
+chuoi_kieu_nhan_chung: 447 ky tu;  khop hop dong: True
+bam_info 0xe1f7c122f0ebca95935affd04b4b5e05dfd24b6e853293500bf3bd3e78ac6304  khop: True
+bam_dau_ra 0x99bb577d89a0f494d0e358e41611dd62e303b60c286b34ba7916b6b0e457e385  khop: True
+bam_lenh 0x285011b4e77542c16d3bad7f86d07ab7438ad3a587aa999051a46e02630b0a38  khop: True
+domain_separator khop: True
+digest 0x63bd51c51f09a18e1db9297f95330ce9936c089cb02f8a27482843593d066266  khop: True
+nguoi_ky_khoi_phuc 0xe05fcc23807536bee418f142d19fa0d21bb0cff7  la_alice: True
+do_dai_lenh_ma_hoa 640 byte = 20 tu
+
+PHAN_RA  (dau_ra(t) = 20 - floor(1 * t / 100), t tinh tu decayStartTime)
+t =   0: 20.00 B
+t =  10: 19.90 B
+t =  26: 19.74 B
+t =  50: 19.50 B
+t =  99: 19.01 B
+t = 100: 19.00 B
+t = 200: 19.00 B
+khop: True
+
+KHOP_QUA_POOL  (pool v2: 1000 A, 2000 B)
+pool_doi_10_A_duoc 19743160687941225977 (19.743161 B)
+giay_dau_tien_khop_duoc 26  luong_doi_khi_do 19.74
+loi_cua_nguoi_khop_tai_t_26 3160687941225977 (0.003161 B)  khop: True
+gia_tri_tuyet_doi: alice nhan 19.74 B; ban thang vao pool se nhan 19.743161 B truoc phi gas
+
+DOC_QUYEN
+vuot_quyen_100_phan_van: 20 * 10100 / 10000 = 20200000000000000000  khop: True
+t_80 (phan ra bat dau tu t = 30): 20 - 50/100 = 19.5  khop: True
+
+DONG_KY
+muc_dau_sau_dong_ky 19.9;  alice nhan 19.9
+dong_ky_0, t = 40: 19.5 - 0.5 * 10 / 100 = 19.45  khop: True
+
+UU_TIEN  (dau_ra = 19.5 * (1e7 + (phi_uu_tien - 1000) * 1) / 1e7, lam tron len)
+phi uu tien    500 wei: vuot nen      0, dau ra 19.5000 B
+phi uu tien  51000 wei: vuot nen  50000, dau ra 19.5975 B
+phi uu tien 201000 wei: vuot nen 200000, dau ra 19.8900 B
+khop: True
+
+PHI_GIAO_THUC
+5_phan_van_cua_19.5_B 9750000000000000  khop: True
+
+KHOP_HAI_LENH
+du_A 100000000000000000  du_B 500000000000000000  khop: True
+
+KICH_CO  (ma chay, byte)
+DutchOrderReactor 11743
+ExclusiveDutchOrderReactor 12186
+V2DutchOrderReactor 13003
+LimitOrderReactor 9858
+PriorityOrderReactor 12920
+OrderQuoter 3494
+gas_khop_truc_tiep 117750  gas_khop_qua_pool 269393
+
+BAI_TOAN_1  (lam tron: dau ra 1007 -> 1000 wei va luong vao 1000 -> 1007 wei trong 100 giay, t = 33)
+dau_ra 1005   luong_vao 1003   gia tri chinh xac cua phan thay doi: 2.31
+
+BAI_TOAN_2  (hai nguoi khop, moi nguoi ton 0.02 B tien gas)
+kho rieng: nguon 19.900000 B, nguong 19.880000 B, giay dau tien co lai 12, lenh doi 19.88 B
+pool v2: nguon 19.743161 B, nguong 19.723161 B, giay dau tien co lai 28, lenh doi 19.72 B
+
+BAI_TOAN_3  (lenh uu tien 19.5 B, he so 1, nen 1000 wei; nguoi khop lay B tu pool)
+phi_vuot_nen_lon_nhat_con_lai 124697  phi_uu_tien_cua_giao_dich 125697  dau_ra 19743159150000000000 (19.743159 B)  loi_con_lai 1537941225977
+
+BAI_TOAN_4  (hai dau ra 19.5 va 0.05 B; vuot quyen 100 phan van; phi giao thuc 5 phan van)
+sau_vuot_quyen 19.695 0.0505  phi_toi_da 9872750000000000 (0.00987275 B)  tong_nguoi_khop_tra 19.75537275
+khong_vuot_quyen: phi_toi_da 0.009775  tong 19.559775

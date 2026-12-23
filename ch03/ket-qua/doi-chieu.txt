@@ -1,0 +1,120 @@
+HANG_SO  (hang[2^i] so voi 2^128 / 1.0001^(2^i / 2); sai lech tinh bang don vi cuoi cua Q128.128)
+bit  hang_trong_ma_nguon                 sai_lech_so_voi_gia_tri_dung
+     1  0xfffcb933bd6fad37aa2d162d1a594001  +0
+     2  0xfff97272373d413259a46990580e213a  +1
+     4  0xfff2e50f5f656932ef12357cf3c7fdcc  +1
+     8  0xffe5caca7e10e4e61c3624eaa0941cd0  +1
+    16  0xffcb9843d60f6159c9db58835c926644  +1
+    32  0xff973b41fa98c081472e6896dfb254c0  +1
+    64  0xff2ea16466c96a3843ec78b326b52861  +1
+   128  0xfe5dee046a99a2a811c461f1969c3053  +1
+   256  0xfcbe86c7900a88aedcffc83b479aa3a4  +1
+   512  0xf987a7253ac413176f2b074cf7815e54  +1
+  1024  0xf3392b0822b70005940c7a398e4b70f3  +1
+  2048  0xe7159475a2c29b7443b29c7fa6e889d9  +1
+  4096  0xd097f3bdfd2022b8845ad8f792aa5825  +0
+  8192  0xa9f746462d870fdf8a65dc1f90e061e5  +1
+ 16384  0x70d869a156d2a1b890bb3df62baf32f7  +1
+ 32768  0x31be135f97d08fd981231505542fcfa6  +1
+ 65536  0x09aa508b5b7a84e1c677de54f3e99bc9  +1
+131072  0x005d6af8dedb81196699c329225ee604  +0
+262144  0x00002216e584f5fa1ea926041bedfe98  +1
+524288  0x00000000048a170391f7dc42444e8fa2  +0
+so_hang 20
+
+TICK_SANG_GIA  (hop dong so voi Python va so voi gia tri chinh xac)
+tick      hop_dong == python   hop_dong - ceil(chinh_xac)   sai_lech_tuong_doi
+ -887272  True       +0  +0.000e+00
+ -500000  True       +0  +0.000e+00
+ -100000  True       +0  +0.000e+00
+  -27726  True       +0  +0.000e+00
+  -13864  True       +0  +0.000e+00
+      -1  True       +0  +0.000e+00
+       0  True       +0  +0.000e+00
+       1  True       +0  +0.000e+00
+       2  True       +0  +0.000e+00
+      60  True       +0  +0.000e+00
+   13863  True       +0  +0.000e+00
+   13864  True       +0  +0.000e+00
+   27726  True       +0  +0.000e+00
+   27727  True       +0  +0.000e+00
+  100000  True       +0  +0.000e+00
+  500000  True   +891706279453  +1.565e-28
+  887272  True   +42600278393864514032402589439  +2.915e-20
+
+CHAY_TAY  tick = 13863
+nhi_phan 0b11011000100111 cac_bit_bat [1, 2, 4, 32, 512, 1024, 4096, 8192]
+ratio_Q128_cho_tick_am 170146600118806920450031902982008185764 = 0.500015918128
+sau_nghich_dao 680543067898288706873709721891349895212 = 1.999936329514
+sqrtPriceX96 158451280532937661482419288227
+gia = 1.0001^13863 = 3.999745322  gia_tick_ke = 4.000145297
+
+MULDIV  (hop dong so voi a*b//d cua Python)
+truong_hop_1: so_bit_cua_tich=  6  xuong_khop=True  len_khop=True  du=True
+truong_hop_2: so_bit_cua_tich=301  xuong_khop=True  len_khop=True  du=False
+truong_hop_3: so_bit_cua_tich=512  xuong_khop=True  len_khop=True  du=False
+truong_hop_4: so_bit_cua_tich=258  xuong_khop=True  len_khop=True  du=True
+truong_hop_5: so_bit_cua_tich=264  xuong_khop=True  len_khop=True  du=True
+truong_hop_6: so_bit_cua_tich=456  xuong_khop=True  len_khop=True  du=True
+
+VI_DU  (gia 4, L = 2000, khoang gia [1, 16]; token 18 chu so thap phan)
+amount0_chinh_xac 500000000000000000000  amount1_chinh_xac 2000000000000000000000
+v2_can_cho_cung_L: x = 1000000000000000000000  y = 4000000000000000000000
+sqrt_gia_moi = ceil(L*Q96*sP / (L*Q96 + dx*sP)) = 144051204571389704715534455157
+sqrt_gia_moi / Q96 = 1.818181818181818  (4000/2200 = 1.818181818181818)
+token1_ra = floor(L*(sP - sQ)/Q96) = 363636363636363636363
+token1_ra_theo_v2_khong_phi = floor(4000*100/1100 * 1e18) = 363636363636363636363
+gia_moi = 3.305785124
+khop_hop_dong True True
+amount0_voi_mep_tick_27726 = 499968163236844952153  hop_dong = 499968163236844952153
+gia_tai_tick_27726 = 15.997962642
+
+LAM_TRON  (giua tick 0 va tick 1)
+L        amount0_chinh_xac  amount1_chinh_xac
+    1000  0.049996  0.049999
+   10000  0.499963  0.499988
+  100000  4.999625  4.999875
+ 1000000  49.996250  49.998750
+
+HANG_SO_LAM_TRON  (so voi gia tri dung lam tron toi so nguyen gan nhat)
+so_hang_bang_gia_tri_lam_tron_gan_nhat 20 / 20
+
+GIA_SANG_TICK  (cac hang so cua getTickAtSqrtRatio)
+K / 2^64 = 13863.636746828   1/log2(sqrt(1.0001)) = 13863.636746855
+bien_duoi / 2^128 = 0.010000497   bien_tren / 2^128 = 0.856169738
+sai_so_cua_log2_voi_14_bit_le * K/2^64 = 0.846169
+chay_tay_voi_sqrtPriceX96 = 2 * 2^96:
+msb 129  log_2/2^64 = 1.000000000  log_sqrt10001/2^128 = 13863.636747  tickLow 13863  tickHi 13864
+tick = 13863
+chay_tay_voi_gia_moi_cua_vi_du:
+msb 128  log_2/2^64 = 0.862487793  log_sqrt10001/2^128 = 11957.217460  tickLow 11957  tickHi 11958
+tick = 11957  hop_dong = 11957
+python_khop_hop_dong_tren_luoi_tick True
+ti_le_tickLow_khac_tickHi_tren_20000_gia_ngau_nhien = 0.8642
+
+MULDIV_8BIT  (a = 200, b = 150, mau = 201; tu may W = 2^8)
+a*b = 30000  mm = a*b mod 255 = 165  prod0 = 48  prod1 = 117  kiem: 30000
+du = 51  sau_khi_tru_du: prod1 = 116  prod0 = 253  gia_tri = 29949
+twos = 1
+hat_giong = 89  mau*hat_giong mod 16 = 1
+sau_buoc 1 inv = 121  mau*inv mod 256 = 1
+sau_buoc 2 inv = 121  mau*inv mod 256 = 1
+ket_qua = prod0*inv mod 256 = 149  a*b//mau = 149
+
+HIEU_QUA_VON  (gia hien tai P = 4, L = 2000; so sanh voi pool v2 can 1000 A + 4000 B = 8000 tinh theo B)
+khoang_gia                 token0      token1   gia_tri_theo_B  ti_le_so_voi_v2
+[3.96, 4.04] (+-1%)          4.9628     20.0503        39.9015       200.49
+[3.6, 4.4] (+-10%)          46.5374    205.2668       391.4165        20.44
+[2, 8]                     292.8932   1171.5729      2343.1458         3.41
+[1, 16]                    500.0000   2000.0000      4000.0000         2.00
+[0.25, 64]                 750.0000   3000.0000      6000.0000         1.33
+[0.01, 1600]               950.0000   3800.0000      7600.0000         1.05
+
+BAI_TOAN
+bai1: L = 423.606798  USDC_can = 2538.0512  v2_can_L: x=9.4721 y=18944.27
+bai1: gia_roi_xuong_1500: ETH = 2.465345  gia_len_2500: USDC = 4774.1192
+bai4: P_tho = 500000000.0  tick = 200311  tick_chia_het_60 duoi/tren = 200280 200340
+   tick 200280  gia_ETH = 2006.2497  sqrtPriceX96 = 1768834045779052043454760588947211
+   tick 200340  gia_ETH = 1994.2489  sqrtPriceX96 = 1774148249530804575772217603691274
+bang_tick: [(1, '1.000100'), (10, '1.001000'), (100, '1.010050'), (1000, '1.105165'), (6932, '2.000036'), (10000, '2.718146'), (23028, '10.000998'), (100000, '22015.456049')]
+log_1.0001(2) = 6931.818  log_1.0001(10) = 23027.002  1.0001^887272 = 2^ 127.999892

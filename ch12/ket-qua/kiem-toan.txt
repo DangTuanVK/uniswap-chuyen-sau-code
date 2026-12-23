@@ -1,0 +1,10 @@
+
+[PASS] test_SauKhiSua()
+Logs:
+  SAU_KHI_SUA
+  co_19_B TRANSFER_FROM_FAILED
+  alice_con_A 1000000000000000000000
+  co_38_B_alice_nhan_B 38000000000000000000
+  nguoi_khop_con_B 0
+
+

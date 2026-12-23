@@ -1,0 +1,10 @@
+do_dai_chinh_thuc_byte 11636
+do_dai_tu_dung_byte 11636
+bam_chinh_thuc 0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f
+bam_tu_dung    0x91a8092be56fea367d3b345d91a9df73b5ae1067121c6398d912263d58a8b04e
+bam_ghi_cung   0x96e8ac4277198ff8b6f785478aa9a39f403cb768dd02cbee326c3e7da348845f
+chinh_thuc_khop_ghi_cung True
+so_khoi_metadata 1 1
+so_byte_khac_nhau 32
+vi_tri_byte_khac_dau_cuoi 11511 11542
+giong_nhau_sau_khi_bo_metadata True

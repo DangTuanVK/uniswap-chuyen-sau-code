@@ -1,0 +1,110 @@
+Khảo sát repos/ (đầu nhánh chính). Ngày chạy: 2026-12-18
+
+## Commit đầu nhánh chính của mỗi kho
+v4-core                bea7f6d1 2026-10-23
+v4-periphery           1e1d8e9a 2026-12-14
+universal-router       2fc038e 2026-12-14
+UniswapX               4003bedf 2026-12-08
+permit2                a9f1e5c 2026-12-07
+unichain-contracts     d5557a7 2026-03-23
+
+## v4-periphery: tệp .sol MỚI so với mốc 4d85e047 (chỉ src/, lọc nhóm tính năng)
+AaveLendingAdapter.sol
+AaveV4LendingAdapter.sol
+base/PositionAmountResolver.sol
+CompoundV3LendingAdapter.sol
+hooks/permissionedPools/BaseAllowListChecker.sol
+hooks/permissionedPools/interfaces/IAllowlistChecker.sol
+hooks/permissionedPools/interfaces/IPermissionsAdapterFactory.sol
+hooks/permissionedPools/interfaces/IPermissionsAdapter.sol
+hooks/permissionedPools/libraries/PermissionFlags.sol
+hooks/permissionedPools/PermissionedPositionManager.sol
+hooks/permissionedPools/PermissionedV4Router.sol
+hooks/permissionedPools/PermissionsAdapterFactory.sol
+hooks/permissionedPools/PermissionsAdapter.sol
+interfaces/external/aave/IAaveOracle.sol
+interfaces/external/aave/IPoolAddressesProvider.sol
+interfaces/external/aave/IPoolDataProvider.sol
+interfaces/external/aave/IPool.sol
+interfaces/external/aave-v4/IAaveOracle.sol
+interfaces/external/aave-v4/ISpoke.sol
+interfaces/external/compound-v3/IComet.sol
+interfaces/external/IHookStats.sol
+interfaces/IAmountResolver.sol
+interfaces/ILendingAdapter.sol
+interfaces/IMarginAccount.sol
+interfaces/IMarginRouter.sol
+interfaces/IMsgSender.sol
+interfaces/IReservesLens.sol
+lens/ReservesLens.sol
+libraries/MarginActions.sol
+libraries/MarginCalldataDecoder.sol
+libraries/TransientPlanState.sol
+libraries/Units.sol
+MarginAccountFactory.sol
+MarginAccount.sol
+MarginRouter.sol
+MorphoLendingAdapter.sol
+types/Call.sol
+types/Ltv.sol
+types/Market.sol
+types/PositionData.sol
+
+## v4-periphery: hằng số hành động MỚI (Actions.sol và MarginActions.sol)
+constant INCREASE_LIQUIDITY = 0x00
+constant DECREASE_LIQUIDITY = 0x01
+constant MINT_POSITION = 0x02
+constant BURN_POSITION = 0x03
+constant INCREASE_LIQUIDITY_FROM_DELTAS = 0x04
+constant MINT_POSITION_FROM_DELTAS = 0x05
+constant SWAP_EXACT_IN_SINGLE = 0x06
+constant SWAP_EXACT_IN = 0x07
+constant SWAP_EXACT_OUT_SINGLE = 0x08
+constant SWAP_EXACT_OUT = 0x09
+constant DONATE = 0x0a
+constant SETTLE = 0x0b
+constant SETTLE_ALL = 0x0c
+constant SETTLE_PAIR = 0x0d
+constant TAKE = 0x0e
+constant TAKE_ALL = 0x0f
+constant TAKE_PORTION = 0x10
+constant TAKE_PAIR = 0x11
+constant CLOSE_CURRENCY = 0x12
+constant CLEAR_OR_TAKE = 0x13
+constant SWEEP = 0x14
+constant WRAP = 0x15
+constant UNWRAP = 0x16
+constant MINT_6909 = 0x17
+constant BURN_6909 = 0x18
+constant UNWIND_WITH_FALLBACK = 0x19
+constant ACCOUNT_SUPPLY_COLLATERAL = 0x30
+constant ACCOUNT_WITHDRAW_COLLATERAL = 0x31
+constant ACCOUNT_BORROW = 0x32
+constant ACCOUNT_REPAY = 0x33
+constant ACCOUNT_SWEEP = 0x34
+constant ASSERT_HEALTH = 0x35
+constant SET_ACCOUNT = 0x37
+constant PULL_TO_ACCOUNT = 0x38
+constant ROUTE_SWAP = 0x39
+constant ASSERT_ACCOUNT_BALANCE = 0x3a
+
+## universal-router: lệnh MỚI so với mốc (Commands.sol ở repos/ so với code-uniswap/)
+constant COMMAND_TYPE_MASK = 0x7f
+constant PAY_PORTION_FULL_PRECISION = 0x07
+constant UNWRAP_WETH_EXACT = 0x0f
+constant RESOLVE = 0x15
+constant V4_PROTOCOL_FEE_UPDATE = 0x16
+constant V3_PROTOCOL_FEE_UPDATE = 0x17
+constant ACROSS_V4_DEPOSIT_V3 = 0x40
+
+## UniswapX: reactor MỚI so với mốc v2.1.0
+V3DutchOrderReactor.sol
+
+## universal-router: thẻ phiên bản 2.x
+2.0.0
+2.1.1
+2.1.2
+2.2.0
+2.3.0
+2.3.0-audit-fixes
+2.3.0-audit-scope

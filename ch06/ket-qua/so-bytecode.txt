@@ -1,0 +1,10 @@
+rpc https://ethereum-rpc.publicnode.com
+khoi 26654899  thoi_gian_unix 1797568751
+dia_chi 0x000000000004444c5dc75cB358380D2e3dE08A90
+do_dai_ban_bien_dich 24009
+do_dai_tren_mainnet 24009
+vi_tri_immutable [(13606, 32)]
+so_byte_khac 15
+so_byte_khac_ngoai_immutable 0
+immutable_tai 13606 mainnet 0x000000000000000000000000000000000004444c5dc75cb358380d2e3de08a90
+khop_ngoai_immutable True

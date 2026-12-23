@@ -1,0 +1,15 @@
+ totalSupply           o  0  vi tri  0   32  byte   uint256
+ balanceOf             o  1  vi tri  0   32  byte   mapping(address => uint256)
+ allowance             o  2  vi tri  0   32  byte   mapping(address => mapping(address => uint256))
+ DOMAIN_SEPARATOR      o  3  vi tri  0   32  byte   bytes32
+ nonces                o  4  vi tri  0   32  byte   mapping(address => uint256)
+ factory               o  5  vi tri  0   20  byte   address
+ token0                o  6  vi tri  0   20  byte   address
+ token1                o  7  vi tri  0   20  byte   address
+ reserve0              o  8  vi tri  0   14  byte   uint112
+ reserve1              o  8  vi tri  14   14  byte   uint112
+ blockTimestampLast    o  8  vi tri  28   4  byte   uint32
+ price0CumulativeLast  o  9  vi tri  0   32  byte   uint256
+ price1CumulativeLast  o  10  vi tri  0   32  byte   uint256
+ kLast                 o  11  vi tri  0   32  byte   uint256
+ unlocked              o  12  vi tri  0   32  byte   uint256

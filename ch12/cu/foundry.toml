@@ -1,0 +1,16 @@
+# Dự án Foundry riêng cho mã TRƯỚC KHI SỬA của chương 12 (v3-core trước bản sửa TOB-UNI-005, UniswapX v1.0.0).
+# Tách khỏi dự án chính để các hợp đồng trùng tên (UniswapV3Pool, LimitOrderReactor...) không lẫn với bản đã sửa.
+# Mã cũ nằm ở hai git worktree trong ../../../code-uniswap (xem VERSIONS.md); remappings.txt do ../../tao-remapping.sh sinh.
+[profile.default]
+src = "src"
+test = "test"
+out = "out"
+cache_path = "cache"
+libs = []
+allow_paths = ["../../../code-uniswap", "../../"]
+auto_detect_solc = true
+ffi = false
+optimizer = true
+optimizer_runs = 800
+evm_version = "istanbul"
+fs_permissions = [{ access = "read", path = "../../out" }]

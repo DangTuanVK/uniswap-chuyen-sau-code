@@ -1,0 +1,44 @@
+TRUOT_GIA  (du tru 1000 A, 4000 B; gia bien 4 B/A)
+vao_A  ra_B_khong_phi  ra_B_co_phi  gia_thuc_hien  truot_gia_%
+    1          3.9960       3.9840         3.9840        0.40
+   10         39.6040      39.4863         3.9486        1.28
+   50        190.4762     189.9319         3.7986        5.03
+  100        363.6364     362.6444         3.6264        9.34
+  250        800.0000     798.0788         3.1923       20.19
+  500       1333.3333    1330.6640         2.6613       33.47
+ 1000       2000.0000    1996.9955         1.9970       50.08
+
+SO_NGUYEN  (getAmountOut tren don vi nho nhat)
+vao=100 x=1000 y=4000 ra=362 chinh_xac=362.6444
+vao=1 x=1000 y=4000 ra=3 chinh_xac=3.9840
+vao=3 x=1000 y=4000 ra=11 chinh_xac=11.9283
+vao=1 x=4000 y=1000 ra=0 chinh_xac=0.2492
+
+TON_THAT_TAM_THOI  (gia tri vi the so voi giu nguyen, khong tinh phi)
+ti_le_gia  gia_tri_pool/giu_nguyen  ton_that_%
+     0.25                 0.800000      20.000
+     0.50                 0.942809       5.719
+     0.80                 0.993808       0.619
+     1.00                 1.000000       0.000
+     1.25                 0.993808       0.619
+     2.00                 0.942809       5.719
+     4.00                 0.800000      20.000
+    10.00                 0.574960      42.504
+
+PHI_GIAO_THUC  (cong thuc cua _mintFee)
+can_k_truoc 2000000000000000000000
+can_k_sau 2000272783070532703213
+lp_duc_cho_kho 45458678273016505
+phan_cua_kho 2.2729339136508253e-05
+mot_phan_sau_muc_tang_can_k 2.27288225253929e-05
+
+FLASH_SWAP  (vay 500 B, tra bang B)
+tra_toi_thieu 501504513540621865597
+phi_hieu_dung_% 0.30090270812437314
+
+VI_DU_WHITEPAPER  (phuong trinh 8: 100 DAI + 1 ETH, sau do 96 DAI + 1,5 ETH, s1 = 10)
+ti_so_(can_k2-can_k1)/(5*can_k2+can_k1) 0.02857142857142857
+sm_theo_cong_thuc_7 0.2857142857142857
+phan_cua_kho_trong_pool 0.027777777777777776
+mot_phan_sau_cua_f 0.027777777777777776
+phi_flash_tuong_doi_3/997_% 0.30090270812437314

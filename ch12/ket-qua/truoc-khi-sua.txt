@@ -1,0 +1,39 @@
+
+[FAIL: vm.getCode: the path out/LimitOrderReactor.sol/LimitOrderReactor.json is not allowed to be accessed for read operations] test_V1_KhopThuong()
+[FAIL: vm.getCode: the path out/LimitOrderReactor.sol/LimitOrderReactor.json is not allowed to be accessed for read operations] test_V1_TanCong()
+
+
+Failing tests:
+Encountered 2 failing tests in test/KhopDoi.t.sol:KhopDoiTest
+[FAIL: vm.getCode: the path out/LimitOrderReactor.sol/LimitOrderReactor.json is not allowed to be accessed for read operations] test_V1_KhopThuong()
+[FAIL: vm.getCode: the path out/LimitOrderReactor.sol/LimitOrderReactor.json is not allowed to be accessed for read operations] test_V1_TanCong()
+
+Encountered a total of 2 failing tests, 0 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 2 failed tests
+
+[PASS] test_SauKhiSua()
+Logs:
+  SAU_KHI_SUA
+  khong_tra IIA
+  sau_lenh_bi_tu_choi pool_token0 259170667702403216540 pool_token1 259170667702403216540
+  sau_lenh_bi_tu_choi eve_token0 0 eve_token1 0
+  tra_thua_1_don_vi_nhan_token1 9871580343970612988
+
+[PASS] test_SauKhiSua_NguoiTraDung()
+Logs:
+  SAU_KHI_SUA_NGUOI_TRA_DUNG
+  tra_dung_10_nhan_token1_ban_sua 9871580343970612988
+
+[FAIL: vm.getCode: the path out/UniswapV3Factory.sol/UniswapV3Factory.json is not allowed to be accessed for read operations] test_TruocKhiSua()
+[FAIL: vm.getCode: the path out/UniswapV3Factory.sol/UniswapV3Factory.json is not allowed to be accessed for read operations] test_TruocKhiSua_NguoiTraDung()
+
+
+Failing tests:
+Encountered 2 failing tests in test/TOB005.t.sol:TOB005Test
+[FAIL: vm.getCode: the path out/UniswapV3Factory.sol/UniswapV3Factory.json is not allowed to be accessed for read operations] test_TruocKhiSua()
+[FAIL: vm.getCode: the path out/UniswapV3Factory.sol/UniswapV3Factory.json is not allowed to be accessed for read operations] test_TruocKhiSua_NguoiTraDung()
+
+Encountered a total of 2 failing tests, 2 tests succeeded
+
+Tip: Run `forge test --rerun` to retry only the 2 failed tests

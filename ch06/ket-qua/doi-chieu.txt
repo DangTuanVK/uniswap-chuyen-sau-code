@@ -1,0 +1,32 @@
+HAI_CHANG  (10 A -> B -> C, hai pool gia 1, thanh khoan 1000, phi 0,3%)
+chang_1: vao 10000000000000000000 ra 9871580343970612988 (9.871580)  khop_v4: True
+chang_2: vao 9871580343970612988 ra 9746045359743426010 (9.746045)  khop_v4: True
+v4_bang_v3: True
+cong_thuc_v2: chang_1 9.871580  chang_2 9.746045
+so_no_sau_chang_1: A -10000000000000000000  B 9871580343970612988  -> 2 khoan khac 0
+so_no_sau_chang_2: A -10000000000000000000  B 0  C 9746045359743426010  -> 2 khoan khac 0
+so_lan_chuyen_ERC20: v4 2  v3 4
+
+GAS  (moi phep do mot phep thu rieng, cung trang thai dau; so cua chuoi thu, khong phai mainnet)
+  v4_gas_hai_chang 170989
+  v3_gas_hai_chang 222675
+  v4_gas_mot_chang 112289
+  v3_gas_mot_chang 114625
+hai_chang: v4/v3 = 0.768   mot_chang: v4/v3 = 0.980
+chang_thu_hai_them: v4 58700  v3 108050
+tao_pool: v3 4655352  v4 34534  v4/v3 = 0.74%  giam 99.26%
+claims: lan_1 119262  lan_2 79762
+
+ETH  (pool ETH/A gia 1, thanh khoan 100)
+1 ETH -> A: 987158034397061298  khop_v4: True
+1 A -> ETH: 1006840997055393520  khop_v4: True
+
+CLAIMS_6909
+lan_1: nhan 9871580343970612988 B duoi dang so du 6909  khop_v4: True
+lan_2: doi lai 9871580343970612988 B, nhan 9940384381909227901 A  khop_v4: True
+mat_sau_hai_lan_doi (phi cua hai lenh): 0.059616 A
+
+NAP  (luong token cua mot vi the L tren [-887220, 887220] tai gia 1)
+L = 1000: token0 999999999999999999946  token1 999999999999999999946
+L = 100: token0 99999999999999999995  token1 99999999999999999995
+A_trong_PoolManager_sau_setUp 1099999999999999999941  khop_v4: True

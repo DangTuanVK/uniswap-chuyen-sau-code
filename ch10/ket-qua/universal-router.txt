@@ -1,0 +1,162 @@
+No files changed, compilation skipped
+
+Ran 13 tests for ch10/UniversalRouter.t.sol:UniversalRouterTest
+[PASS] test_BaChang()
+Logs:
+  BA_CHANG
+  commands 0x0a080010
+  do_dai_input 352 256 256
+  do_dai_input_v4 864
+  router_nhan_B 19743160687941225977
+  router_nhan_C 19680057396918115750
+  alice_tra_A 10000000000000000000
+  alice_nhan_D 19617168136788238454
+  router_con_B 0
+  router_con_C 0
+  router_con_D 0
+  han_muc_cua_router luong 0 han 1802592000 nonce 1
+  v2_du_tru_A 1010000000000000000000
+  v2_du_tru_B 1980256839312058774023
+  B_truoc_C true
+  C_truoc_D false
+  toi_thieu_20_D_loi_la_V4TooLittleReceived true
+  sau_giao_dich_bi_huy luong 0 han 1802592000 nonce 1
+
+[PASS] test_ChuKy()
+Logs:
+  CHU_KY
+  chainid 31337
+  permit2 0xc7183455a4C133Ae270771860664b6B7ec320bB1
+  alice 0xe05fcC23807536bEe418f142D19fa0d21BB0cfF7
+  token 0x5615dEB798BB3E4dFa0139dFa1b3D433Cc23b72f
+  spender 0x0000000000000000000000000000000000000B0b
+  amount 500000000000000000000
+  expiration 1802592000
+  nonce 0
+  sigDeadline 1800003600
+  domain_typehash 0x8cad95687ba82c2ce50e74f7b754645e5117c3a5bec8151c0726d5857980a866
+  details_typehash 0x65626cad6cb96493bf6f5ebea28756c966f023ab9e8a83a7101849d5573b3678
+  single_typehash 0xf3841cd1ff0085026a6327b620b67997ce40f282c88a8e905a7a5626e310f3d0
+  domain_separator 0xdafb48229938c280dce51737d439ee1119dad49e63c1705ed6a2e4673112aa6f
+  domain_separator_khop_hop_dong true
+  struct_hash 0xc2b9e157226edbf07f58b548baa07466c3c4a38ce634c0906fc5795edd3d1677
+  digest 0x4bc42d5dffd9bd8d1a0b1abe9d41f0aebb584122adf60fd9553eceea1f1e8b3b
+  v 28
+  r 0x1367d09f069cd9920e407c1f707caa7c0e911f243029853e3de4c6f229dd2458
+  s 0x403813d0de7fadb0ca706624c15d05236b43ba1ae2d6a70248ab99d54d49da56
+  sau_permit luong 500000000000000000000 han 1802592000 nonce 1
+  nop_lai InvalidNonce
+  nguoi_khac_ky InvalidSigner
+  sua_luong InvalidSigner
+  qua_han_nop SignatureExpired
+  do_dai_chu_ky_gon 64
+  sau_permit_gon luong 900000000000000000000 han 1802592000 nonce 2
+
+[PASS] test_ChuyenTheoChuKy()
+Logs:
+  CHUYEN_THEO_CHU_KY
+  transfer_typehash 0x939c21a48a8dbe3a9a2404a1d46691e4d39f6583d6ec6b35714604c986d80106
+  carol_nhan 60000000000000000000
+  bitmap_tu_0_sau_nonce_5 32
+  dung_lai_nonce_5 InvalidNonce
+  bitmap_tu_0_sau_nonce_3 40
+  bitmap_tu_1_sau_nonce_263 128
+  yeu_cau_101 InvalidAmount(100)
+  dave_dung_chu_ky_cap_cho_bob InvalidSigner
+  nonce_9_da_bi_huy InvalidNonce
+  bitmap_tu_0_cuoi 552
+  han_muc_luu_tru_cua_bob 0
+  witness_typehash 0xb3e3e3c55c0a62fd293ca40ac3d6b6d909abed6e38d7f3135312ee8fc7508fb9
+  witness 0xbfa9a00dece6d4b1ee93415a1863134db11e4d83e0f5b20427bdb09403ddc64c
+  doi_ma_lenh_thanh_43 InvalidSigner
+  lenh_42_carol_nhan 7000000000000000000
+
+[PASS] test_CoChoPhepLoi()
+Logs:
+  CO_CHO_PHEP_LOI
+  lenh_0e_khong_co ExecutionFailed(0, BalanceTooLow)
+  commands_co_co 0x8e08
+  alice_tra_A 2000000000000000000
+  alice_nhan_B 3980063752876763733
+  mot_lenh_hai_dau_vao LengthMismatch
+  qua_han TransactionDeadlinePassed
+  lenh_07 InvalidCommandType(7)
+  lenh_87 InvalidCommandType(7)
+  lenh_88_doi_loi V2TooLittleReceived
+
+[PASS] test_DiChuyen()
+Logs:
+  DI_CHUYEN
+  v3_token 1
+  v3_thanh_khoan 3383749980973837142785
+  bob_di_chuyen_token_cua_alice NotAuthorizedForToken
+  v4_token 3
+  v4_chu_la_alice true
+  v4_thanh_khoan 1717249943619917122368
+  alice_nhan_lai_B 0
+  alice_nhan_lai_C 0
+  posm_con_B 0
+  posm_con_C 0
+  v3_token_da_huy true
+  giam_thanh_khoan_qua_router OnlyMintAllowed
+  transferFrom_qua_router InvalidAction
+
+[PASS] test_Gas()
+Logs:
+  GAS
+  gas_ba_chang 349957
+  kich_thuoc_ma_router 19521
+  kich_thuoc_ma_permit2 9152
+
+[PASS] test_HanMuc()
+Logs:
+  HAN_MUC
+  sau_khi_tieu_200 luong 300000000000000000000 han 1802592000 nonce 1
+  carol_nhan 200000000000000000000
+  tieu_301 InsufficientAllowance(300)
+  dave_tieu AllowanceExpired(0)
+  sau_30_ngay AllowanceExpired
+  han_muc_toi_da_khong_bi_tru true
+  expiration_0_luu_thanh_thoi_gian_khoi true
+  khoi_sau AllowanceExpired
+  sau_lockdown_A luong 0 han 1802592000 nonce 1
+  nang_nonce_70000 ExcessiveInvalidation
+  sau_invalidateNonces_11 luong 0 han 1802592000 nonce 11
+
+[PASS] test_KeHoachCon()
+Logs:
+  KE_HOACH_CON
+  commands 0xa108
+  alice_tra_A 2000000000000000000
+  khong_co ExecutionFailed(0, ExecutionFailed(1, BalanceTooLow))
+  execute_khong_han_chot_goi_duoc_tu_ngoai true
+
+[PASS] test_LanTheo()
+[PASS] test_LenhLoi()
+Logs:
+  LENH_LOI
+  doi_khong_dat_muc_toi_thieu V2TooLittleReceived
+  alice_con_A 1000000000000000000000
+
+[PASS] test_NguoiNhanKhong()
+Logs:
+  NGUOI_NHAN_KHONG
+  bob_nhan 0
+  dia_chi_0_nhan 4000000000000000000
+
+[PASS] test_PermitBiNopTruoc()
+Logs:
+  PERMIT_BI_NOP_TRUOC
+  sau_khi_mallory_nop luong 10000000000000000000 han 1802592000 nonce 1
+  lenh_0a ExecutionFailed(0, InvalidNonce)
+  commands 0x8a080010
+  alice_nhan_D 19617168136788238454
+
+[PASS] test_PhiGiaoDien()
+Logs:
+  PHI_GIAO_DIEN
+  erin_nhan_C 24922515225232044
+  alice_nhan_C 9944083574867585702
+  router_con_C 0
+
+

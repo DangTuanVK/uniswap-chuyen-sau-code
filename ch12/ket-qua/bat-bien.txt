@@ -1,0 +1,11 @@
+
+Ran 2 tests for ch12/BatBien.t.sol:BatBienTest
+[PASS] invariant_GiaTriLPKhongGiam() (runs: 200, calls: 10000)
+
+
+[PASS] test_ChiDoi_KKhongGiam() (gas: 1409709)
+Suite result: ok. 2 passed; 0 failed; 0 skipped
+
+  CHI_DOI
+  so_lan_doi 50
+  gia_tri_mot_LP_cuoi_tren_dau_phan_nghin 1010

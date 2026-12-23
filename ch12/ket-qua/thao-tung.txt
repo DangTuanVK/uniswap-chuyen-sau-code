@@ -1,0 +1,25 @@
+
+[PASS] test_GiaTucThoi()
+Logs:
+  GIA_TUC_THOI
+  gia_dau 1000000000000000000
+  gia_sau_khi_doi_1000_A 250375563345017526
+
+[PASS] test_Sandwich()
+Logs:
+  SANDWICH
+  nan_nhan_nhan_neu_khong_bi_kep 90661089388014913158
+  ke_kep_mua_500_A_nhan_B 332665999332665999332
+  nan_nhan_thuc_nhan 41591048238127898897
+  nan_nhan_mat_vi_bi_kep 49070041149887014261
+  ke_kep_ban_lai_B_nhan_A 554274838875874659765
+  ke_kep_lai_A 54274838875874659765
+
+[PASS] test_TWAP()
+Logs:
+  TWAP
+  tich_luy_sau_100s_gia_1 100
+  tich_luy_day_gia_roi_dao_cung_khoi 0
+  tich_luy_sau_10s_o_gia_cao 159
+
+

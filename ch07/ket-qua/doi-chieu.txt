@@ -1,0 +1,48 @@
+DOI_100  (cung lenh doi 100 A tren v3 va v4)
+python_v4: delta0 -100000000000000000000 delta1 386504464852413859554  khop_v4: True
+v4_bang_v3: True  luong_ra: True
+phi  alice: 114166166635996399 (0.114166)
+phi    bob: 47945012598715046 (0.047945)
+phi  carol: 137888820765288554 (0.137889)
+khop_v4_phi_vi_the: True
+
+BA_KIEU_LENH
+ra_co_dinh: delta0 -12563787395589691832 delta1 50000000000000000000  khop_v4: True  khop_v3: True
+gioi_han_13800: sqrt 157952969166834129406882462476  khop_v4: True
+gioi_han: delta0 -19178005039486018656 delta1 76238930055295066654 tick 13799 L 5000  khop_v4: True
+vuot: delta0 -1064953638202578264875 delta1 2240287234505234428751 tick -887272  khop_v4: True
+
+PHI_GIAO_THUC  (500 phan trieu moi chieu, phi LP 3000)
+slot0.protocolFee = 500 + 500 * 4096 = 2048500
+swapFee = 500 + 3000 - floor(500 * 3000 / 10^6) = 3499
+buoc  tick_ke      L   vao_chua_phi          phi_LP              
+   1    13800  12000  19120471024367560600     57543637790708002
+   2    13200   5000  76375085723884827076    229853138216550307
+   3        0   2000   4154543251747612323     12503223992741693
+delta1 386319181715347849196 (386.319182)  khop_v4: True
+phi_giao_thuc 49999999999999999  khop_v4: True
+fg0 19402064416225016049687321625377597  khop_v4: True  tick 13119
+phi  alice: 114035085577813149 (0.114035)
+phi    bob: 47953031492256668 (0.047953)
+phi  carol: 137911882929930184 (0.137912)
+khop_v4_phi_vi_the: True  tong_phi_LP 0.299900  tong_phi_LP_khi_khong_co_phi_giao_thuc 0.300000
+luong_ra_giam 185283137066010358 (0.185283 B, 0.0479%)
+
+PHI_DONG  (mot vi the L = 2000 tren [0, 27720])
+phi     0: delta1 363636363636363636363 (363.636364)  khop_v4: True
+phi  3000: delta1 362644357552059652632 (362.644358)  khop_v4: True
+phi 10000: delta1 360327570518653321201 (360.327571)  khop_v4: True
+
+DONATE  (1 A va 2 B tai tick 13863, L = 12000)
+fg0_tang 28356863910078205288614550619314017  khop_v4: True   fg1_tang 56713727820156410577229101238628035  khop_v4: True
+alice: 166666666666666666 A, 333333333333333333 B  khop_v4: True
+bob: 833333333333333333 A, 1666666666666666666 B  khop_v4: True
+5 B tai mep 13800 (tick 13799, L = 5000): alice 1999999999999999999 carol 2999999999999999999  khop_v4: True
+
+GIOI_HAN_THANH_KHOAN_MOI_TICK  (khoang cach tick 60)
+v3: so tick 29575  toi da 11505743598341114571880798222544994  khop: True
+v4: so tick 29576  toi da 11505354575363080317263139282924270  khop: True
+v4 dem them tick -887280  nam ngoai MIN_TICK = -887272
+
+GAS  (so cua chuoi thu)
+doi_100_qua_hai_tick: v4 174459  v3 174934

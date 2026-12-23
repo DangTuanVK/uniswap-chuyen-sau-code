@@ -1,0 +1,160 @@
+No files changed, compilation skipped
+
+Ran 14 tests for ch06/KeToanV4.t.sol:KeToanV4Test
+[PASS] test_Claims6909()
+Logs:
+  CLAIMS_6909
+  lan_1_so_lan_chuyen_ERC20 1
+  lan_1_gas 119262
+  so_du_6909_B 9871580343970612988
+  B_cua_PoolManager_doi khong
+  lan_2_so_lan_chuyen_ERC20 0
+  lan_2_gas 79762
+  so_du_6909_B_sau 0
+  so_du_6909_A_sau 9940384381909227901
+  so_du_6909_A_cua_nguoi_nhan 1000000000000000000
+
+[PASS] test_ConNo()
+Logs:
+  CON_NO
+  khong_tra: A -10000000000000000000 B 9871580343970612988 C 0
+     ETH 0 so_khoan_khac_0 2
+  vay_so_du_A_tang 500000000000000000000
+  vay_sau_take: A -500000000000000000000 B 0 C 0
+     ETH 0 so_khoan_khac_0 1
+  tra_du_truoc_clear: A 5 B 0 C 0
+     ETH 0 so_khoan_khac_0 1
+  tra_du_truoc_clear: A 5 B 0 C 0
+     ETH 0 so_khoan_khac_0 1
+  nam_giao_dich_bi_huy_dung_ma_loi true
+
+[PASS] test_DocTrangThai()
+Logs:
+  DOC_TRANG_THAI
+  poolId 0x49f0b4b56a17fc683718034a52f4425f8877807e3cf8e8acd6b0790f1c693c4f
+  poolId_la_keccak_cua_khoa true
+  o_trang_thai_pool 0x2978c21e4c972d8f30332a0c03cc1590bdf49e47d10e2a5ef0c8cc00d264015e
+  slot0_tho 0x000000000bb80000000000000000000000000001000000000000000000000000
+  slot0_sqrtPriceX96 79228162514264337593543950336
+  slot0_tick 0
+  slot0_protocolFee 0
+  slot0_lpFee 3000
+  liquidity_tho 0x00000000000000000000000000000000000000000000003635c9adc5dea00000
+  liquidity 1000000000000000000000
+  so_du_A_cua_PoolManager 1099999999999999999941
+  so_du_B_cua_PoolManager 1999999999999999999892
+  so_du_C_cua_PoolManager 999999999999999999946
+  so_du_ETH_cua_PoolManager 99999999999999999995
+  kich_thuoc_ma_PoolManager 24009
+
+[PASS] test_ETH()
+Logs:
+  ETH
+  PoolManager_giu_ETH 99999999999999999995
+  eth_sau_doi: A 987158034397061298 B 0 C 0
+     ETH -1000000000000000000 so_khoan_khac_0 2
+  eth_settle_tra_ve 1000000000000000000
+  eth_cuoi: A 0 B 0 C 0
+     ETH 0 so_khoan_khac_0 0
+  doi_1_ETH_nhan_A 987158034397061298
+  doi_1_A_nhan_ETH 1006840997055393520
+  ETH_cua_nguoi_dung_doi 6840997055393520
+  ETH_cua_PoolManager_doi -6840997055393520
+
+[PASS] test_GasHaiChangV3()
+Logs:
+  GAS_HAI_CHANG_V3
+  v3_gas_hai_chang 222675
+
+[PASS] test_GasHaiChangV4()
+Logs:
+  GAS_HAI_CHANG_V4
+  v4_gas_hai_chang 170989
+
+[PASS] test_GasMotChangV3()
+Logs:
+  GAS_MOT_CHANG_V3
+  v3_so_lan_chuyen_ERC20 2
+  v3_gas_mot_chang 114625
+
+[PASS] test_GasMotChangV4()
+Logs:
+  GAS_MOT_CHANG_V4
+  v4_so_lan_chuyen_ERC20 2
+  v4_gas_mot_chang 112289
+
+[PASS] test_HaiChang()
+Logs:
+  HAI_CHANG
+  0_ban_dau: A 0 B 0 C 0
+     ETH 0 so_khoan_khac_0 0
+  chang_1_delta0 -10000000000000000000
+  chang_1_delta1 9871580343970612988
+  1_sau_chang_1: A -10000000000000000000 B 9871580343970612988 C 0
+     ETH 0 so_khoan_khac_0 2
+  chang_2_delta0 -9871580343970612988
+  chang_2_delta1 9746045359743426010
+  2_sau_chang_2: A -10000000000000000000 B 0 C 9746045359743426010
+     ETH 0 so_khoan_khac_0 2
+  settle_tra_ve 10000000000000000000
+  3_sau_khi_tra_A: A 0 B 0 C 9746045359743426010
+     ETH 0 so_khoan_khac_0 1
+  4_sau_khi_nhan_C: A 0 B 0 C 0
+     ETH 0 so_khoan_khac_0 0
+  v4_C_nhan 9746045359743426010
+  v4_A_tra 10000000000000000000
+  v4_C_tang 9746045359743426010
+  v4_so_du_B_cua_PoolManager_doi khong
+  v4_so_lan_chuyen_ERC20 2
+  v3_C_nhan 9746045359743426010
+  v3_so_lan_chuyen_ERC20 4
+
+[PASS] test_Khoa()
+Logs:
+  KHOA
+  ngoai_callback_isUnlocked false
+  sync_ngoai_callback_loai_tien_la_A true
+  sync_ngoai_callback_du_tru 1099999999999999999941
+  trong_callback_isUnlocked true
+  trong_callback_o_khoa_tho 0x0000000000000000000000000000000000000000000000000000000000000001
+  unlock_tra_ve xin chao
+  sau_unlock_isUnlocked false
+  o_Unlocked_dung_cong_thuc true
+  o_NonzeroDeltaCount_dung_cong_thuc true
+
+[PASS] test_LanTheo()
+[PASS] test_TaoPool()
+Logs:
+  TAO_POOL
+  v3_gas_tao_va_khoi_tao 4655352
+  v3_kich_thuoc_ma_pool 22142
+  v4_gas_khoi_tao 34534
+  v4_pool_phi_1234_khoang_cach_7 true
+
+[PASS] test_TraDuVaQuenSync()
+Logs:
+  TRA_DU
+  tra_du_truoc_clear: A 5 B 0 C 0
+     ETH 0 so_khoan_khac_0 1
+  tra_du_sau_clear: A 0 B 0 C 0
+     ETH 0 so_khoan_khac_0 0
+  QUEN_SYNC
+  quen_sync_settle_tra_ve 0
+  quen_sync_sau_settle: A -10000000000000000000 B 9678589273850043128 C 0
+     ETH 0 so_khoan_khac_0 2
+  quen_sync_lan_hai_settle_tra_ve 10000000000000000000
+  quen_sync_PoolManager_nhan_A 20000000000000000000
+
+[PASS] test_Vay()
+Logs:
+  VAY
+  vay_so_du_A_tang 500000000000000000000
+  vay_sau_take: A -500000000000000000000 B 0 C 0
+     ETH 0 so_khoan_khac_0 1
+  vay_sau_khi_tra: A 0 B 0 C 0
+     ETH 0 so_khoan_khac_0 0
+  nguoi_vay_mat_A 0
+  PoolManager_them_A 0
+  PoolManager_giu_A 1099999999999999999941
+
+
